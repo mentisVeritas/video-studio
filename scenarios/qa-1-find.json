@@ -1,0 +1,343 @@
+{
+  "id": "qa-1-find",
+  "title": "Finding risks",
+  "part": "1/5",
+  "genre": "study-explainer",
+  "look": "стикеры: сплошной яркий фон (свой у каждой части), чёрный контур, белые карточки с жёсткой тенью; вопрос сверху, анимация по словам, блиц с таймером",
+  "style": "sticker",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": true,
+  "theme": {
+    "bg": "#FFD447",
+    "band": "{\"title\": \"Finding risks\", \"part\": \"1/5\", \"qs\": [[8.133, 21.7, 1], [21.7, 38.133, 2], [38.133, 54.933, 3]]}"
+  },
+  "voice": {
+    "voiceId": "vQxSi2EuaRWwBw3nn6dK",
+    "model": "eleven_v3",
+    "stability": 1.0,
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "track": "voice/qa-1-find/voice.mp3",
+    "speech": [
+      [
+        0.35,
+        7.546
+      ],
+      [
+        8.483,
+        20.211
+      ],
+      [
+        22.05,
+        36.637
+      ],
+      [
+        38.483,
+        53.435
+      ],
+      [
+        55.283,
+        58.613
+      ],
+      [
+        79.217,
+        82.251
+      ]
+    ]
+  },
+  "music": {
+    "file": "bright-pluck.mp3",
+    "volume": 0.12,
+    "duck": 0.045
+  },
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "hook",
+      "duration": 8.1333,
+      "voiceover": "Пятница, вечер, твоё приложение с пиццей запустилось. {0}И сразу упало. А ведь это можно было узнать заранее.",
+      "data": {
+        "visual": "alarm",
+        "title": "Finding risks",
+        "range": "Q1–3",
+        "hold": 0.6,
+        "cues": [
+          3.95
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 13.5667,
+      "transition": "push",
+      "voiceover": "Зачем искать риски заранее? Представь лодку на берегу. Нужно {0}заметить проблемы, {1}слабые места {2}и сюрпризы {!}до того, как они навредят проекту. {3}Залатал дыры на берегу — спокойно плывёшь.",
+      "data": {
+        "q": 1,
+        "en": "What is the main goal of finding risks early?",
+        "ans": "To spot *problems, weak points, and surprises* before they hurt the project.",
+        "visual": "boat",
+        "hold": 1.5,
+        "cues": [
+          4.289,
+          5.497,
+          6.209,
+          9.389
+        ],
+        "ansAt": 7.049
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 16.4333,
+      "transition": "push",
+      "voiceover": "Какие риски мы ищем? Четыре вида. {0}Технические: упал сервер. {1}Проблемы в ежедневной работе: некому развозить заказы. {2}Задержки: не успели к запуску. {3}И деньги: {!}бюджет закончился раньше, чем проект.",
+      "data": {
+        "q": 2,
+        "en": "What are the four main types of risks we look for?",
+        "ans": "*Tech* problems, *daily work* problems, *delays*, and *money* problems.",
+        "visual": "types",
+        "hold": 1.5,
+        "cues": [
+          2.947,
+          5.294,
+          8.907,
+          11.467
+        ],
+        "ansAt": 12.604
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 16.8,
+      "transition": "push",
+      "voiceover": "Как найти скрытые риски ещё до разработки? Они как айсберг: главное под водой. {0}Ищем слабые места в безопасности. {1}Смотрим, на чём ошибались раньше. {2}{!}И спрашиваем людей: курьер знает то, чего не видит программист.",
+      "data": {
+        "q": 3,
+        "en": "How do we find hidden risks before building?",
+        "ans": "By looking for *security weak spots*, checking *past mistakes*, and *asking the people* involved.",
+        "visual": "iceberg",
+        "hold": 1.5,
+        "cues": [
+          6.365,
+          8.725,
+          11.045
+        ],
+        "ansAt": 11.045
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "ready",
+      "duration": 4.1333,
+      "transition": "slide",
+      "voiceover": "Теперь проверь себя. Ответь вслух, пока идёт таймер.",
+      "data": {
+        "n": 3,
+        "cues": []
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 1,
+        "en": "Why find risks early?",
+        "keys": [
+          "Problems",
+          "Weak points",
+          "Surprises"
+        ],
+        "k": 1,
+        "n": 3,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 2,
+        "en": "Four types of risks?",
+        "keys": [
+          "Tech",
+          "Daily work",
+          "Delays",
+          "Money"
+        ],
+        "k": 2,
+        "n": 3,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 3,
+        "en": "How to find hidden risks?",
+        "keys": [
+          "Security weak spots",
+          "Past mistakes",
+          "Ask people"
+        ],
+        "k": 3,
+        "n": 3,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "end",
+      "duration": 4.7,
+      "transition": "slide",
+      "voiceover": "Дальше: как понять, какой риск страшнее.",
+      "data": {
+        "part": 1,
+        "next": "Measuring risks",
+        "hold": 1.3,
+        "cues": []
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.182,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 34.304,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 49.178,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 62.867,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 69.467,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 76.067,
+      "volume": 0.16
+    }
+  ],
+  "captions": [
+    {"text": "Пятница,", "start": 0.35, "end": 0.95},
+    {"text": "вечер,", "start": 1.07, "end": 1.75},
+    {"text": "твоё", "start": 1.79, "end": 1.99},
+    {"text": "приложение", "start": 2.03, "end": 2.47},
+    {"text": "с пиццей", "start": 2.51, "end": 2.87},
+    {"text": "запустилось.", "start": 2.93, "end": 3.67},
+    {"text": "И сразу", "start": 3.95, "end": 4.63},
+    {"text": "упало.", "start": 4.683, "end": 5.11},
+    {"text": "А ведь", "start": 5.35, "end": 5.75},
+    {"text": "это можно", "start": 5.83, "end": 6.31},
+    {"text": "было", "start": 6.358, "end": 6.55},
+    {"text": "узнать", "start": 6.59, "end": 6.87},
+    {"text": "заранее.", "start": 6.91, "end": 7.35},
+    {"text": "Зачем", "start": 8.483, "end": 8.862},
+    {"text": "искать", "start": 8.922, "end": 9.262},
+    {"text": "риски", "start": 9.302, "end": 9.582},
+    {"text": "заранее?", "start": 9.622, "end": 10.342},
+    {"text": "Представь", "start": 10.398, "end": 10.862},
+    {"text": "лодку", "start": 10.902, "end": 11.182},
+    {"text": "на берегу.", "start": 11.209, "end": 11.742},
+    {"text": "Нужно", "start": 11.942, "end": 12.382},
+    {"text": "заметить", "start": 12.422, "end": 12.782},
+    {"text": "проблемы,", "start": 12.844, "end": 13.582},
+    {"text": "слабые", "start": 13.63, "end": 13.902},
+    {"text": "места", "start": 13.969, "end": 14.302},
+    {"text": "и сюрпризы", "start": 14.342, "end": 15.022},
+    {"text": "до того,", "start": 15.182, "end": 15.822},
+    {"text": "как они", "start": 15.862, "end": 16.142},
+    {"text": "навредят", "start": 16.182, "end": 16.622},
+    {"text": "проекту.", "start": 16.682, "end": 17.382},
+    {"text": "Залатал", "start": 17.522, "end": 18.062},
+    {"text": "дыры", "start": 18.102, "end": 18.302},
+    {"text": "на берегу —", "start": 18.329, "end": 18.782},
+    {"text": "спокойно", "start": 19.086, "end": 19.582},
+    {"text": "плывёшь.", "start": 19.635, "end": 20.062},
+    {"text": "Какие", "start": 22.05, "end": 22.407},
+    {"text": "риски", "start": 22.447, "end": 22.727},
+    {"text": "мы", "start": 22.78, "end": 22.887},
+    {"text": "ищем?", "start": 22.967, "end": 23.527},
+    {"text": "Четыре", "start": 23.647, "end": 24.007},
+    {"text": "вида.", "start": 24.071, "end": 24.407},
+    {"text": "Технические:", "start": 24.647, "end": 25.607},
+    {"text": "упал", "start": 25.74, "end": 26.087},
+    {"text": "сервер.", "start": 26.156, "end": 26.887},
+    {"text": "Проблемы", "start": 26.994, "end": 27.527},
+    {"text": "в ежедневной", "start": 27.567, "end": 28.167},
+    {"text": "работе:", "start": 28.224, "end": 28.647},
+    {"text": "некому", "start": 28.787, "end": 29.367},
+    {"text": "развозить", "start": 29.415, "end": 29.767},
+    {"text": "заказы.", "start": 29.834, "end": 30.327},
+    {"text": "Задержки:", "start": 30.607, "end": 31.447},
+    {"text": "не успели", "start": 31.58, "end": 32.247},
+    {"text": "к запуску.", "start": 32.287, "end": 32.887},
+    {"text": "И деньги:", "start": 33.167, "end": 34.247},
+    {"text": "бюджет", "start": 34.304, "end": 34.647},
+    {"text": "закончился", "start": 34.7, "end": 35.207},
+    {"text": "раньше,", "start": 35.264, "end": 35.687},
+    {"text": "чем", "start": 35.787, "end": 36.087},
+    {"text": "проект.", "start": 36.144, "end": 36.567},
+    {"text": "Как найти", "start": 38.483, "end": 38.978},
+    {"text": "скрытые", "start": 39.042, "end": 39.378},
+    {"text": "риски", "start": 39.438, "end": 39.858},
+    {"text": "ещё", "start": 39.978, "end": 40.338},
+    {"text": "до разработки?", "start": 40.391, "end": 41.218},
+    {"text": "Они", "start": 41.398, "end": 41.938},
+    {"text": "как айсберг:", "start": 41.998, "end": 43.018},
+    {"text": "главное", "start": 43.074, "end": 43.458},
+    {"text": "под водой.", "start": 43.518, "end": 44.178},
+    {"text": "Ищем", "start": 44.498, "end": 45.058},
+    {"text": "слабые", "start": 45.106, "end": 45.378},
+    {"text": "места", "start": 45.431, "end": 45.698},
+    {"text": "в безопасности.", "start": 45.738, "end": 46.658},
+    {"text": "Смотрим,", "start": 46.858, "end": 47.538},
+    {"text": "на чём", "start": 47.591, "end": 47.938},
+    {"text": "ошибались", "start": 48.002, "end": 48.498},
+    {"text": "раньше.", "start": 48.544, "end": 48.898},
+    {"text": "И спрашиваем", "start": 49.178, "end": 50.018},
+    {"text": "людей:", "start": 50.085, "end": 50.698},
+    {"text": "курьер", "start": 50.768, "end": 51.218},
+    {"text": "знает", "start": 51.278, "end": 51.618},
+    {"text": "то,", "start": 51.698, "end": 51.938},
+    {"text": "чего", "start": 52.018, "end": 52.338},
+    {"text": "не видит", "start": 52.391, "end": 52.738},
+    {"text": "программист.", "start": 52.782, "end": 53.378},
+    {"text": "Теперь", "start": 55.283, "end": 55.564},
+    {"text": "проверь", "start": 55.61, "end": 55.964},
+    {"text": "себя.", "start": 56.028, "end": 56.524},
+    {"text": "Ответь", "start": 56.604, "end": 57.004},
+    {"text": "вслух,", "start": 57.057, "end": 57.404},
+    {"text": "пока", "start": 57.484, "end": 57.804},
+    {"text": "идёт", "start": 57.857, "end": 58.124},
+    {"text": "таймер.", "start": 58.164, "end": 58.524},
+    {"text": "Дальше:", "start": 79.217, "end": 79.931},
+    {"text": "как понять,", "start": 79.991, "end": 80.731},
+    {"text": "какой", "start": 80.798, "end": 81.131},
+    {"text": "риск", "start": 81.171, "end": 81.451},
+    {"text": "страшнее.", "start": 81.531, "end": 82.251}
+  ]
+}

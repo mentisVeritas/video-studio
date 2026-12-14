@@ -1,0 +1,17 @@
+{
+  "id": "_example",
+  "title": "Пример сценария",
+  "style": "glow",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": false,
+  "music": null,
+  "voice": null,
+  "scenes": [
+    { "type": "title", "duration": 2.5, "kicker": "пример", "title": "Как это работает", "subtitle": "сцены из JSON" },
+    { "type": "counter", "duration": 2.5, "label": "Цель", "to": 300000, "suffix": "₽" },
+    { "type": "chart", "duration": 3, "chart": "line", "title": "Накопления", "data": [{"label":"1","value":10},{"label":"2","value":25},{"label":"3","value":45},{"label":"4","value":80}] },
+    { "type": "people", "duration": 2.5, "count": 10, "highlight": 3, "label": "3 из 10 копят" },
+    { "type": "cta", "duration": 2.5, "text": "Начни сегодня", "sub": "подпишись" }
+  ]
+}

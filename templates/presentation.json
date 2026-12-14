@@ -1,0 +1,97 @@
+{
+  "id": "tpl-presentation",
+  "genre": "presentation",
+  "look": "ВЫБРАТЬ: спокойная деловая подача",
+  "style": "clean",
+  "format": "16:9",
+  "fps": 30,
+  "subtitles": true,
+  "voice": {
+    "mode": "tts"
+  },
+  "music": {
+    "file": "calm-pulse.mp3",
+    "volume": 0.1,
+    "duck": 0.04
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 3,
+      "kicker": "Компания",
+      "title": "Название доклада",
+      "subtitle": "подзаголовок",
+      "voiceover": "Вступление."
+    },
+    {
+      "type": "statement",
+      "duration": 3.5,
+      "text": "Проблема рынка",
+      "voiceover": "Проблема."
+    },
+    {
+      "type": "icons",
+      "duration": 3.5,
+      "title": "Решение",
+      "items": [
+        {
+          "icon": "target",
+          "label": "Пункт"
+        },
+        {
+          "icon": "layers",
+          "label": "Пункт"
+        },
+        {
+          "icon": "trending-up",
+          "label": "Пункт"
+        }
+      ],
+      "voiceover": "Решение."
+    },
+    {
+      "type": "chart",
+      "duration": 4,
+      "chart": "line",
+      "title": "Рост",
+      "unit": "%",
+      "data": [
+        {
+          "label": "Q1",
+          "value": 10
+        },
+        {
+          "label": "Q2",
+          "value": 25
+        },
+        {
+          "label": "Q3",
+          "value": 45
+        }
+      ],
+      "voiceover": "Метрики (реальные)."
+    },
+    {
+      "type": "compare",
+      "duration": 3.5,
+      "title": "Мы и рынок",
+      "left": {
+        "label": "Рынок",
+        "value": "…"
+      },
+      "right": {
+        "label": "Мы",
+        "value": "…"
+      },
+      "winner": "right",
+      "voiceover": "Отличие."
+    },
+    {
+      "type": "cta",
+      "duration": 3,
+      "text": "Контакты",
+      "sub": "mail@site.com",
+      "voiceover": "Призыв."
+    }
+  ]
+}

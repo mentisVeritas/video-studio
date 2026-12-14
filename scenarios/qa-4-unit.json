@@ -1,0 +1,399 @@
+{
+  "id": "qa-4-unit",
+  "title": "Unit & integration",
+  "part": "4/5",
+  "genre": "study-explainer",
+  "look": "стикеры: сплошной яркий фон (свой у каждой части), чёрный контур, белые карточки с жёсткой тенью; вопрос сверху, анимация по словам, блиц с таймером",
+  "style": "sticker",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": true,
+  "theme": {
+    "bg": "#FFB199",
+    "band": "{\"title\": \"Unit & integration\", \"part\": \"4/5\", \"qs\": [[6.433, 16.667, 12], [16.667, 33.5, 13], [33.5, 46.933, 14], [46.933, 61.066, 15]]}"
+  },
+  "voice": {
+    "voiceId": "vQxSi2EuaRWwBw3nn6dK",
+    "model": "eleven_v3",
+    "stability": 1.0,
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "track": "voice/qa-4-unit/voice.mp3",
+    "speech": [
+      [
+        0.35,
+        5.826
+      ],
+      [
+        6.783,
+        15.164
+      ],
+      [
+        17.017,
+        32.009
+      ],
+      [
+        33.85,
+        45.426
+      ],
+      [
+        47.283,
+        59.574
+      ],
+      [
+        61.416,
+        64.305
+      ],
+      [
+        91.516,
+        95.299
+      ]
+    ]
+  },
+  "music": {
+    "file": "bright-pluck.mp3",
+    "volume": 0.12,
+    "duck": 0.045
+  },
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "hook",
+      "duration": 6.4333,
+      "voiceover": "Каждая деталь работает идеально. {0}Соединили — и всё сломалось. Как так?",
+      "data": {
+        "visual": "puzzle",
+        "title": "Unit & integration",
+        "range": "Q12–15",
+        "hold": 0.6,
+        "cues": [
+          2.75
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 10.2333,
+      "transition": "push",
+      "voiceover": "Что проверяет юнит-тест? {0}Один маленький кусочек кода, {1}{!}отдельно от остального приложения. {2}Например, только функцию, которая считает скидку.",
+      "data": {
+        "q": 12,
+        "en": "What do we test in unit testing?",
+        "ans": "*One small piece of code* on its own, *separate* from the rest of the app.",
+        "visual": "unit",
+        "hold": 1.5,
+        "cues": [
+          2.233,
+          4.153,
+          5.824
+        ],
+        "ansAt": 4.153
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 16.8333,
+      "transition": "push",
+      "voiceover": "Какие ошибки он ловит лучше всего? {!}Мелкие ошибки в логике и расчётах внутри одного кусочка. {0}Пицца стоит десять долларов, скидка два. {1}Ждём восемь, {2}а функция выдаёт двенадцать. {3}Нашли: вместо минуса стоял плюс.",
+      "data": {
+        "q": 13,
+        "en": "What kind of mistakes does unit testing catch best?",
+        "ans": "Small *logic or math mistakes* inside a *single piece* of code.",
+        "visual": "math",
+        "hold": 1.5,
+        "cues": [
+          6.515,
+          9.315,
+          10.315,
+          12.475
+        ],
+        "ansAt": 2.795
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 13.4333,
+      "transition": "push",
+      "voiceover": "Что проверяет интеграционный тест? {0}Берём две части или больше {1}{!}и смотрим, как они общаются и передают данные. {2}Корзина отправила заказ, {3}кухня получила его без ошибок.",
+      "data": {
+        "q": 14,
+        "en": "What does integration testing check?",
+        "ans": "Whether two or more pieces *talk to each other* and *share data properly*.",
+        "visual": "integration",
+        "hold": 1.5,
+        "cues": [
+          2.54,
+          4.68,
+          7.7,
+          9.9
+        ],
+        "ansAt": 4.68
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 14.1333,
+      "transition": "push",
+      "voiceover": "Почему части ломаются вместе, если по отдельности работали? {0}Корзина отправляет дату: пятое марта. {1}А кухня читает её как третье мая. {2}{!}Формат разный, и части не поняли друг друга.",
+      "data": {
+        "q": 15,
+        "en": "Why can parts break when joined together even if each part worked alone?",
+        "ans": "Because they might send data in the *wrong format* or *misunderstand each other*.",
+        "visual": "format",
+        "hold": 1.5,
+        "cues": [
+          3.973,
+          7.133,
+          9.853
+        ],
+        "ansAt": 9.853
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "ready",
+      "duration": 3.7,
+      "transition": "slide",
+      "voiceover": "А теперь ты. Успей ответить вслух до конца таймера.",
+      "data": {
+        "n": 4,
+        "cues": []
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 12,
+        "en": "What does unit testing test?",
+        "keys": [
+          "One small piece of code",
+          "On its own"
+        ],
+        "k": 1,
+        "n": 4,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 13,
+        "en": "What does it catch best?",
+        "keys": [
+          "Small logic mistakes",
+          "Math mistakes"
+        ],
+        "k": 2,
+        "n": 4,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 14,
+        "en": "What does integration testing check?",
+        "keys": [
+          "Pieces talk to each other",
+          "Share data properly"
+        ],
+        "k": 3,
+        "n": 4,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 15,
+        "en": "Why do parts break together?",
+        "keys": [
+          "Wrong data format",
+          "Misunderstanding"
+        ],
+        "k": 4,
+        "n": 4,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "end",
+      "duration": 5.4333,
+      "transition": "slide",
+      "voiceover": "Дальше: проверяем всё приложение целиком.",
+      "data": {
+        "part": 4,
+        "next": "System & acceptance",
+        "hold": 1.3,
+        "cues": []
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx-tap.mp3",
+      "at": 10.586,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 19.462,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 38.18,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 56.786,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 68.566,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 75.166,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 81.766,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 88.366,
+      "volume": 0.16
+    }
+  ],
+  "captions": [
+    {"text": "Каждая", "start": 0.35, "end": 0.697},
+    {"text": "деталь", "start": 0.757, "end": 1.097},
+    {"text": "работает", "start": 1.177, "end": 1.817},
+    {"text": "идеально.", "start": 1.897, "end": 2.537},
+    {"text": "Соединили —", "start": 2.75, "end": 3.657},
+    {"text": "и всё", "start": 4.017, "end": 4.377},
+    {"text": "сломалось.", "start": 4.43, "end": 5.177},
+    {"text": "Как так?", "start": 5.237, "end": 5.697},
+    {"text": "Что проверяет", "start": 6.783, "end": 7.547},
+    {"text": "юнит-тест?", "start": 7.627, "end": 8.507},
+    {"text": "Один", "start": 8.667, "end": 8.987},
+    {"text": "маленький", "start": 9.044, "end": 9.467},
+    {"text": "кусочек", "start": 9.527, "end": 9.947},
+    {"text": "кода,", "start": 10.007, "end": 10.547},
+    {"text": "отдельно", "start": 10.587, "end": 10.907},
+    {"text": "от остального", "start": 10.96, "end": 11.547},
+    {"text": "приложения.", "start": 11.587, "end": 12.187},
+    {"text": "Например,", "start": 12.258, "end": 13.067},
+    {"text": "только", "start": 13.101, "end": 13.307},
+    {"text": "функцию,", "start": 13.364, "end": 13.987},
+    {"text": "которая", "start": 14.012, "end": 14.187},
+    {"text": "считает", "start": 14.235, "end": 14.587},
+    {"text": "скидку.", "start": 14.627, "end": 15.027},
+    {"text": "Какие", "start": 17.017, "end": 17.342},
+    {"text": "ошибки", "start": 17.406, "end": 17.822},
+    {"text": "он", "start": 17.902, "end": 18.062},
+    {"text": "ловит", "start": 18.102, "end": 18.382},
+    {"text": "лучше", "start": 18.449, "end": 18.782},
+    {"text": "всего?", "start": 18.835, "end": 19.182},
+    {"text": "Мелкие", "start": 19.462, "end": 20.062},
+    {"text": "ошибки", "start": 20.11, "end": 20.462},
+    {"text": "в логике", "start": 20.502, "end": 20.942},
+    {"text": "и расчётах", "start": 21.022, "end": 21.582},
+    {"text": "внутри", "start": 21.639, "end": 21.982},
+    {"text": "одного", "start": 22.028, "end": 22.302},
+    {"text": "кусочка.", "start": 22.362, "end": 22.942},
+    {"text": "Пицца", "start": 23.182, "end": 23.662},
+    {"text": "стоит", "start": 23.715, "end": 23.982},
+    {"text": "десять", "start": 24.046, "end": 24.422},
+    {"text": "долларов,", "start": 24.452, "end": 24.902},
+    {"text": "скидка", "start": 24.962, "end": 25.342},
+    {"text": "два.", "start": 25.422, "end": 25.742},
+    {"text": "Ждём", "start": 25.982, "end": 26.382},
+    {"text": "восемь,", "start": 26.462, "end": 26.862},
+    {"text": "а функция", "start": 26.982, "end": 27.662},
+    {"text": "выдаёт", "start": 27.689, "end": 28.062},
+    {"text": "двенадцать.", "start": 28.169, "end": 28.942},
+    {"text": "Нашли:", "start": 29.142, "end": 30.062},
+    {"text": "вместо", "start": 30.115, "end": 30.462},
+    {"text": "минуса", "start": 30.502, "end": 30.862},
+    {"text": "стоял", "start": 30.958, "end": 31.422},
+    {"text": "плюс.", "start": 31.482, "end": 32.115},
+    {"text": "Что проверяет", "start": 33.85, "end": 34.62},
+    {"text": "интеграционный", "start": 34.68, "end": 35.5},
+    {"text": "тест?", "start": 35.564, "end": 35.9},
+    {"text": "Берём", "start": 36.04, "end": 36.62},
+    {"text": "две", "start": 36.68, "end": 36.86},
+    {"text": "части", "start": 36.94, "end": 37.34},
+    {"text": "или больше", "start": 37.42, "end": 38.06},
+    {"text": "и смотрим,", "start": 38.18, "end": 38.86},
+    {"text": "как они", "start": 38.9, "end": 39.26},
+    {"text": "общаются", "start": 39.313, "end": 39.82},
+    {"text": "и передают", "start": 39.9, "end": 40.46},
+    {"text": "данные.", "start": 40.529, "end": 41.02},
+    {"text": "Корзина", "start": 41.2, "end": 42.06},
+    {"text": "отправила", "start": 42.117, "end": 42.62},
+    {"text": "заказ,", "start": 42.687, "end": 43.34},
+    {"text": "кухня", "start": 43.4, "end": 43.74},
+    {"text": "получила", "start": 43.807, "end": 44.3},
+    {"text": "его", "start": 44.36, "end": 44.54},
+    {"text": "без ошибок.", "start": 44.62, "end": 45.38},
+    {"text": "Почему", "start": 47.283, "end": 47.586},
+    {"text": "части", "start": 47.666, "end": 48.066},
+    {"text": "ломаются", "start": 48.126, "end": 48.546},
+    {"text": "вместе,", "start": 48.615, "end": 49.186},
+    {"text": "если", "start": 49.234, "end": 49.426},
+    {"text": "по отдельности", "start": 49.479, "end": 50.146},
+    {"text": "работали?", "start": 50.199, "end": 50.706},
+    {"text": "Корзина", "start": 50.906, "end": 51.826},
+    {"text": "отправляет", "start": 51.872, "end": 52.386},
+    {"text": "дату:", "start": 52.426, "end": 52.946},
+    {"text": "пятое", "start": 53.026, "end": 53.546},
+    {"text": "марта.", "start": 53.579, "end": 53.906},
+    {"text": "А кухня", "start": 54.066, "end": 54.706},
+    {"text": "читает", "start": 54.746, "end": 55.106},
+    {"text": "её", "start": 55.159, "end": 55.266},
+    {"text": "как третье", "start": 55.326, "end": 56.266},
+    {"text": "мая.", "start": 56.316, "end": 56.546},
+    {"text": "Формат", "start": 56.786, "end": 57.346},
+    {"text": "разный,", "start": 57.406, "end": 57.906},
+    {"text": "и части", "start": 57.946, "end": 58.386},
+    {"text": "не поняли", "start": 58.439, "end": 58.946},
+    {"text": "друг", "start": 58.994, "end": 59.186},
+    {"text": "друга.", "start": 59.239, "end": 59.506},
+    {"text": "А теперь", "start": 61.416, "end": 61.288},
+    {"text": "ты.", "start": 61.416, "end": 61.808},
+    {"text": "Успей", "start": 61.908, "end": 62.248},
+    {"text": "ответить", "start": 62.301, "end": 62.648},
+    {"text": "вслух", "start": 62.701, "end": 63.048},
+    {"text": "до конца", "start": 63.155, "end": 63.688},
+    {"text": "таймера.", "start": 63.748, "end": 64.208},
+    {"text": "Дальше:", "start": 91.86, "end": 92.66},
+    {"text": "проверяем", "start": 92.74, "end": 93.46},
+    {"text": "всё", "start": 93.52, "end": 93.7},
+    {"text": "приложение", "start": 93.76, "end": 94.34},
+    {"text": "целиком.", "start": 94.38, "end": 94.82}
+  ]
+}

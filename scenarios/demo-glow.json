@@ -1,0 +1,153 @@
+{
+  "id": "demo-glow",
+  "title": "Как копить на мечту — glow",
+  "style": "glow",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": true,
+  "voice": {
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "track": "voice/demo-glow/voice.mp3",
+    "speech": [
+      [
+        0.25,
+        2.418
+      ],
+      [
+        3.018,
+        4.951
+      ],
+      [
+        5.551,
+        7.745
+      ],
+      [
+        8.345,
+        10.644
+      ],
+      [
+        11.244,
+        12.942
+      ],
+      [
+        13.542,
+        14.561
+      ]
+    ],
+    "tempo": 0.914
+  },
+  "music": {
+    "file": "calm-pulse.mp3",
+    "volume": 0.35,
+    "duck": 0.1
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 2.768,
+      "kicker": "3 шага",
+      "title": "Как копить на мечту",
+      "voiceover": "Как накопить на мечту?"
+    },
+    {
+      "type": "counter",
+      "duration": 2.533,
+      "label": "Шаг 1 · цель",
+      "to": 300000,
+      "suffix": "₽",
+      "sub": "путешествие",
+      "icon": "plane",
+      "voiceover": "Первый: назови точную сумму."
+    },
+    {
+      "type": "statement",
+      "duration": 2.794,
+      "text": "25 000 ₽ в месяц",
+      "highlight": [
+        "25 000"
+      ],
+      "sub": "шаг 2 · раздели на 12",
+      "icon": "calendar",
+      "voiceover": "Второй: раздели её на двенадцать."
+    },
+    {
+      "type": "chart",
+      "duration": 2.899,
+      "chart": "line",
+      "title": "шаг 3 · автоперевод",
+      "unit": "к",
+      "data": [
+        {
+          "label": "1",
+          "value": 25
+        },
+        {
+          "label": "3",
+          "value": 75
+        },
+        {
+          "label": "6",
+          "value": 150
+        },
+        {
+          "label": "9",
+          "value": 225
+        },
+        {
+          "label": "12",
+          "value": 300
+        }
+      ],
+      "voiceover": "Третий: автоперевод, и не трогай."
+    },
+    {
+      "type": "compare",
+      "duration": 2.298,
+      "title": "через год",
+      "left": {
+        "label": "тратил",
+        "value": "0 ₽"
+      },
+      "right": {
+        "label": "копил",
+        "value": "300 000 ₽"
+      },
+      "winner": "right",
+      "voiceover": "Через год мечта оплачена."
+    },
+    {
+      "type": "cta",
+      "duration": 1.619,
+      "text": "Начни сегодня",
+      "sub": "сохрани",
+      "voiceover": "Начни сегодня."
+    }
+  ],
+  "captions": [
+    {"text": "Как", "start": 0.0, "end": 0.42},
+    {"text": "накопить", "start": 0.42, "end": 0.96},
+    {"text": "на", "start": 0.96, "end": 1.1},
+    {"text": "мечту?", "start": 1.1, "end": 1.5},
+    {"text": "Первый:", "start": 2.6, "end": 3.46},
+    {"text": "назови", "start": 3.56, "end": 3.88},
+    {"text": "точную", "start": 3.88, "end": 4.34},
+    {"text": "сумму.", "start": 4.34, "end": 4.94},
+    {"text": "Второй:", "start": 5.44, "end": 6.02},
+    {"text": "раздели", "start": 6.24, "end": 6.72},
+    {"text": "её", "start": 6.72, "end": 6.88},
+    {"text": "на", "start": 6.88, "end": 7.02},
+    {"text": "двенадцать.", "start": 7.02, "end": 7.64},
+    {"text": "Третий:", "start": 8.4, "end": 8.76},
+    {"text": "автоперевод,", "start": 8.96, "end": 9.66},
+    {"text": "и", "start": 9.86, "end": 9.9},
+    {"text": "не", "start": 9.9, "end": 10.02},
+    {"text": "трогай.", "start": 10.02, "end": 10.48},
+    {"text": "Через", "start": 11.24, "end": 11.54},
+    {"text": "год", "start": 11.54, "end": 11.72},
+    {"text": "мечта", "start": 11.72, "end": 12.16},
+    {"text": "оплачена.", "start": 12.16, "end": 12.72},
+    {"text": "Начни", "start": 13.52, "end": 13.88},
+    {"text": "сегодня.", "start": 13.88, "end": 14.26}
+  ]
+}

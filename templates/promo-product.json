@@ -1,0 +1,100 @@
+{
+  "id": "tpl-promo-product",
+  "genre": "promo",
+  "look": "ВЫБРАТЬ: палитра бренда · крупная типографика · быстрые входы",
+  "style": "clean",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": true,
+  "voice": {
+    "mode": "tts"
+  },
+  "music": {
+    "file": "drive.mp3",
+    "volume": 0.14,
+    "duck": 0.05
+  },
+  "scenes": [
+    {
+      "type": "statement",
+      "duration": 2.4,
+      "text": "Результат за 10 секунд",
+      "highlight": [
+        "10 секунд"
+      ],
+      "voiceover": "Крючок: результат или боль одной фразой."
+    },
+    {
+      "type": "compare",
+      "duration": 3,
+      "title": "Было → стало",
+      "left": {
+        "label": "Раньше",
+        "value": "2 часа",
+        "icon": "clock"
+      },
+      "right": {
+        "label": "С продуктом",
+        "value": "10 с",
+        "icon": "zap"
+      },
+      "winner": "right",
+      "voiceover": "Проблема и решение в одном кадре."
+    },
+    {
+      "type": "title",
+      "duration": 2.6,
+      "kicker": "Знакомьтесь",
+      "title": "Название продукта",
+      "subtitle": "одна фраза, что это",
+      "voiceover": "Представление продукта."
+    },
+    {
+      "type": "screen",
+      "duration": 3.5,
+      "src": "captures/<id>/home.png",
+      "size": [
+        1170,
+        2532
+      ],
+      "device": "phone",
+      "title": "Главная выгода",
+      "voiceover": "Живой экран или фото продукта (см. сцену photo)."
+    },
+    {
+      "type": "icons",
+      "duration": 3,
+      "title": "Три причины",
+      "items": [
+        {
+          "icon": "sparkles",
+          "label": "Выгода 1"
+        },
+        {
+          "icon": "shield-check",
+          "label": "Выгода 2"
+        },
+        {
+          "icon": "rocket",
+          "label": "Выгода 3"
+        }
+      ],
+      "voiceover": "Три выгоды коротко."
+    },
+    {
+      "type": "counter",
+      "duration": 2.6,
+      "to": 10000,
+      "suffix": "+",
+      "label": "клиентов",
+      "voiceover": "Доказательство: реальная цифра (только если она есть)."
+    },
+    {
+      "type": "cta",
+      "duration": 2.6,
+      "text": "Попробуйте сегодня",
+      "sub": "site.com",
+      "voiceover": "Призыв к действию."
+    }
+  ]
+}

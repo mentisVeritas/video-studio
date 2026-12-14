@@ -1,0 +1,19 @@
+# Окружение Managed Agents для видеостудии: пакеты (npm, PyPI) + ElevenLabs + whisper (huggingface)
+# + модели вырезки фото (github releases) + GSAP для HyperFrames (jsdelivr).
+config:
+  type: cloud
+  networking:
+    type: limited
+    allow_package_managers: true
+    allow_mcp_servers: true
+    allowed_hosts:
+      - api.elevenlabs.io
+      - huggingface.co
+      - cdn-lfs.huggingface.co
+      - cas-bridge.xethub.hf.co
+      - cas-server.xethub.hf.co
+      - us.aws.cdn.hf.co
+      - github.com
+      - objects.githubusercontent.com
+      - release-assets.githubusercontent.com
+      - cdn.jsdelivr.net

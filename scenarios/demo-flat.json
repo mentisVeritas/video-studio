@@ -1,0 +1,164 @@
+{
+  "id": "demo-flat",
+  "title": "Как копить на мечту — flat",
+  "style": "flat",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": true,
+  "voice": {
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "track": "voice/demo-flat/voice.mp3",
+    "speech": [
+      [
+        0.25,
+        1.791
+      ],
+      [
+        2.391,
+        4.664
+      ],
+      [
+        5.264,
+        7.537
+      ],
+      [
+        8.137,
+        11.35
+      ],
+      [
+        11.95,
+        14.667
+      ]
+    ],
+    "tempo": 1.034
+  },
+  "music": {
+    "file": "bright-pluck.mp3",
+    "volume": 0.35,
+    "duck": 0.1
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 2.141,
+      "kicker": "3 шага",
+      "title": "Как копить на мечту",
+      "icon": "piggy-bank",
+      "voiceover": "Как накопить на мечту?"
+    },
+    {
+      "type": "icons",
+      "duration": 2.873,
+      "title": "Выбери цель",
+      "items": [
+        {
+          "icon": "plane",
+          "label": "Путешествие"
+        },
+        {
+          "icon": "house",
+          "label": "Квартира"
+        },
+        {
+          "icon": "car",
+          "label": "Машина"
+        },
+        {
+          "icon": "laptop",
+          "label": "Ноутбук"
+        }
+      ],
+      "voiceover": "Выбери цель и узнай её цену."
+    },
+    {
+      "type": "counter",
+      "duration": 2.873,
+      "label": "Цель",
+      "to": 300000,
+      "suffix": "₽",
+      "icon": "plane",
+      "sub": "путешествие мечты",
+      "voiceover": "Например, триста тысяч на путешествие."
+    },
+    {
+      "type": "chart",
+      "duration": 3.813,
+      "chart": "bar",
+      "title": "25 000 ₽ в месяц",
+      "unit": "к",
+      "highlightIndex": 5,
+      "data": [
+        {
+          "label": "2 мес",
+          "value": 50
+        },
+        {
+          "label": "4",
+          "value": 100
+        },
+        {
+          "label": "6",
+          "value": 150
+        },
+        {
+          "label": "8",
+          "value": 200
+        },
+        {
+          "label": "10",
+          "value": 250
+        },
+        {
+          "label": "12",
+          "value": 300
+        }
+      ],
+      "voiceover": "По двадцать пять тысяч в месяц — и за год готово."
+    },
+    {
+      "type": "cta",
+      "duration": 3.317,
+      "text": "Начни сегодня",
+      "sub": "Сохрани",
+      "icon": "sparkles",
+      "voiceover": "Начни прямо сегодня и сохрани, чтобы не забыть."
+    }
+  ],
+  "captions": [
+    {"text": "Как", "start": 0.0, "end": 0.42},
+    {"text": "накопить", "start": 0.42, "end": 0.86},
+    {"text": "на", "start": 0.86, "end": 0.98},
+    {"text": "мечту?", "start": 0.98, "end": 1.36},
+    {"text": "Выбери", "start": 2.36, "end": 2.76},
+    {"text": "цель", "start": 2.76, "end": 3.16},
+    {"text": "и", "start": 3.16, "end": 3.56},
+    {"text": "узнай", "start": 3.56, "end": 3.92},
+    {"text": "её", "start": 3.92, "end": 4.08},
+    {"text": "цену.", "start": 4.08, "end": 4.58},
+    {"text": "Например,", "start": 5.26, "end": 5.6},
+    {"text": "триста", "start": 5.86, "end": 6.1},
+    {"text": "тысяч", "start": 6.1, "end": 6.4},
+    {"text": "на", "start": 6.4, "end": 6.64},
+    {"text": "путешествие.", "start": 6.64, "end": 7.36},
+    {"text": "По", "start": 8.08, "end": 8.3},
+    {"text": "двадцать", "start": 8.3, "end": 8.7},
+    {"text": "пять", "start": 8.7, "end": 8.88},
+    {"text": "тысяч", "start": 8.88, "end": 9.22},
+    {"text": "в", "start": 9.22, "end": 9.42},
+    {"text": "месяц", "start": 9.42, "end": 10.18},
+    {"text": "—", "start": 10.18, "end": 10.3},
+    {"text": "и", "start": 10.3, "end": 10.36},
+    {"text": "за", "start": 10.36, "end": 10.48},
+    {"text": "год", "start": 10.48, "end": 10.68},
+    {"text": "готово.", "start": 10.68, "end": 11.24},
+    {"text": "Начни", "start": 11.86, "end": 12.3},
+    {"text": "прямо", "start": 12.3, "end": 12.52},
+    {"text": "сегодня", "start": 12.52, "end": 12.96},
+    {"text": "и", "start": 12.96, "end": 13.26},
+    {"text": "сохрани,", "start": 13.26, "end": 13.72},
+    {"text": "чтобы", "start": 13.78, "end": 13.92},
+    {"text": "не", "start": 13.92, "end": 14.12},
+    {"text": "забыть.", "start": 14.12, "end": 14.52}
+  ]
+}

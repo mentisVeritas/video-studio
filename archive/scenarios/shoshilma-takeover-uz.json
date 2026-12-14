@@ -1,0 +1,348 @@
+{
+  "id": "shoshilma-takeover-uz",
+  "title": "Shoshilma — захват аккаунта, 45 c (UZ)",
+  "style": "shoshilma-takeover",
+  "format": "16:9",
+  "fps": 24,
+  "subtitles": false,
+  "voice": {
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "language": "uz",
+    "model": "eleven_v3",
+    "speakers": {
+      "narrator": {
+        "voiceId": "cfWx14ZbaEUT4BjIA5tH",
+        "stability": 0.5,
+        "style": 0.15
+      }
+    },
+    "track": "voice/shoshilma-takeover-uz/voice.mp3",
+    "speech": [
+      [
+        0.15,
+        5.322
+      ],
+      [
+        5.5,
+        8.556
+      ],
+      [
+        12.4,
+        17.964
+      ],
+      [
+        20.3,
+        28.738
+      ],
+      [
+        31.4,
+        37.669
+      ],
+      [
+        39.6,
+        42.395
+      ]
+    ]
+  },
+  "music": {
+    "file": "film-tense.mp3",
+    "volume": 0.38,
+    "duck": 0.14,
+    "cues": [
+      {
+        "file": "film-tense.mp3",
+        "scene": 0
+      },
+      {
+        "file": "film-hopeful.mp3",
+        "scene": 2,
+        "volume": 0.36,
+        "duck": 0.13
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "file": "sfx-low-hit.mp3",
+      "at": 0.2,
+      "volume": 0.8
+    },
+    {
+      "file": "sfx-sms.mp3",
+      "at": 0.25,
+      "volume": 0.4
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 1.6,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 2.6,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-ring.mp3",
+      "at": 5.25,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 6.75,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 11.6,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-sms.mp3",
+      "at": 12.5,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 20.8,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-alert.mp3",
+      "at": 21.15,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 22.9,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-alert.mp3",
+      "at": 25.3,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-stop.mp3",
+      "at": 26.6,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-hangup.mp3",
+      "at": 27.8,
+      "volume": 0.4
+    },
+    {
+      "file": "sfx-sms.mp3",
+      "at": 28.95,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-whoosh.mp3",
+      "at": 31.0,
+      "volume": 0.35
+    },
+    {
+      "file": "sfx-alert.mp3",
+      "at": 35.9,
+      "volume": 0.35
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 36.9,
+      "volume": 0.35
+    },
+    {
+      "file": "sfx-whoosh.mp3",
+      "at": 39.0,
+      "volume": 0.35
+    }
+  ],
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "breach",
+      "duration": 5,
+      "transition": "none",
+      "data": {
+        "caption": "Haqiqiy bankda tekshirdik: yangi telefon kirdi — va darhol pul o'tkazdi",
+        "login": "Yangi qurilmadan kirish",
+        "device": "iPhone 14 · Toshkent",
+        "now": "hozir",
+        "transfer": "Kartaga o'tkazma",
+        "sending": "Yuborilmoqda…",
+        "done": "O'tkazma bajarildi",
+        "amount": "15 000 000",
+        "cur": "so'm",
+        "to": "Karta •• 7731",
+        "send": "O'tkazish"
+      },
+      "lines": [
+        {
+          "speaker": "narrator",
+          "at": 0.15,
+          "fit": 4.8,
+          "tight": false,
+          "text": "Biz haqiqiy bankda tekshirdik: yangi telefondan kirildi — va pulni darhol o'tkazish mumkin.",
+          "start": 0.15,
+          "end": 5.322
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "ring",
+      "duration": 7,
+      "transition": "none",
+      "data": {
+        "callerId": "Xavfsizlik xizmati",
+        "incoming": "Kiruvchi qo'ng'iroq",
+        "answer": "Javob berish",
+        "decline": "Rad etish",
+        "script": [
+          "1. «Bankning xavfsizlik xizmati»",
+          "2. Uning MyBank'iga o'z telefonidan kirish",
+          "3. SMS-kodni so'rab olish"
+        ],
+        "loginTitle": "MyBank'ga kirish",
+        "phoneLabel": "Telefon raqami",
+        "phone": "+998 90 123 45 67",
+        "getCode": "Kod olish"
+      },
+      "lines": [
+        {
+          "speaker": "narrator",
+          "at": 0.5,
+          "fit": 6.2,
+          "tight": false,
+          "text": "Firibgar «bankdan» qo'ng'iroq qilib, kodni so'rab olmoqchi bo'ladi.",
+          "start": 5.5,
+          "end": 8.556
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "sms",
+      "duration": 8,
+      "transition": "none",
+      "data": {
+        "sender": "MyBank",
+        "sms": "Kimdir MyBank'ga YANGI iPhone 14 dan kirmoqda, Toshkent. Bu sizmisiz? 1 deb javob bering. Hozir sizga qo'ng'iroq qilib, javob berishni so'rashsa — bu firibgarlar.",
+        "today": "Bugun",
+        "waiting": "Egasining tasdig'i kutilmoqda",
+        "loginTitle": "MyBank'ga kirish",
+        "noCode": "Kod yuborilmadi"
+      },
+      "lines": [
+        {
+          "speaker": "narrator",
+          "at": 0.4,
+          "fit": 7.4,
+          "tight": false,
+          "text": "Shoshilma bilan egasi SMS orqali kirishni tasdiqlamaguncha kod yuborilmaydi. Internetsiz ham.",
+          "start": 12.4,
+          "end": 17.964
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "chain",
+      "duration": 11,
+      "transition": "none",
+      "data": {
+        "transfer": "Kartaga o'tkazma",
+        "amount": "15 000 000",
+        "cur": "so'm",
+        "to": "Yangi qabul qiluvchi · •• 7731",
+        "banner": "Yangi qurilma: o'tkazma 1 soatdan keyin ketadi",
+        "disable": "iPhone 16 Pro ni o'chirish",
+        "devices": "Qurilmalar",
+        "server": "MyBank serveri",
+        "steps": [
+          "Yangi qurilma",
+          "Parolni tiklash",
+          "Egasining telefoni o'chirildi",
+          "Notanishga o'tkazma"
+        ],
+        "label": "Akkauntni egallab olish",
+        "sessionsTitle": "Seanslar",
+        "sessions": [
+          "iPhone 14 · Toshkent",
+          "Veb · Chrome",
+          "iPhone 16 Pro"
+        ],
+        "cut": "uzildi",
+        "ended": "Seans bank tomonidan yakunlandi",
+        "smsOk": "Firibgar kirishini to'xtatdik. Pulingiz joyida.",
+        "sender": "MyBank"
+      },
+      "lines": [
+        {
+          "speaker": "narrator",
+          "at": 0.3,
+          "fit": 10.5,
+          "tight": true,
+          "text": "Yangi qurilma — notanish odamlarga o'tkazmalar uchun bir soat karantin. Sun'iy intellekt egallab olish zanjirini ko'radi va barcha seanslarni uzadi.",
+          "start": 20.3,
+          "end": 28.738
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "cb",
+      "duration": 8,
+      "transition": "none",
+      "data": {
+        "title": "Shoshilma · Markaziy bank tahlilchisi",
+        "sub": "Kirishlar tarmog'i · barcha banklar · bugun",
+        "device": "iPhone 14",
+        "banner": "1 qurilma → 4 bankda 7 akkaunt",
+        "banks": [
+          "MyBank",
+          "B bank",
+          "C bank",
+          "D bank"
+        ],
+        "account": "akkaunt",
+        "mule": "drop",
+        "signal": "Signal barcha banklarga yuborildi"
+      },
+      "lines": [
+        {
+          "speaker": "narrator",
+          "at": 0.4,
+          "fit": 7.4,
+          "tight": true,
+          "text": "Markaziy bank uchun: bitta qurilma to'rtta bankdagi yettita akkauntga kirgan — signal barcha banklarga boradi.",
+          "start": 31.4,
+          "end": 37.669
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "end",
+      "duration": 6,
+      "transition": "fade",
+      "data": {
+        "tagline": "Shoshilma — shoshilmang. Biz tekshiramiz.",
+        "note": "O'zbekistonning barcha banklari uchun"
+      },
+      "lines": [
+        {
+          "speaker": "narrator",
+          "at": 0.6,
+          "fit": 4.6,
+          "tight": false,
+          "text": "Shoshilma — shoshilmang. Biz tekshiramiz.",
+          "start": 39.6,
+          "end": 42.395
+        }
+      ]
+    }
+  ]
+}

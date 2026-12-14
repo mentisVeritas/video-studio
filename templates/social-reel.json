@@ -1,0 +1,59 @@
+{
+  "id": "tpl-social-reel",
+  "genre": "social",
+  "look": "ВЫБРАТЬ: кинетика, крупные слова в ритм",
+  "style": "kinetic",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": false,
+  "voice": {
+    "mode": "tts"
+  },
+  "music": {
+    "file": "genre-edm.mp3",
+    "volume": 0.2,
+    "duck": 0.08
+  },
+  "scenes": [
+    {
+      "type": "statement",
+      "duration": 1.8,
+      "text": "Стоп. Ты делаешь это неправильно",
+      "highlight": [
+        "неправильно"
+      ],
+      "voiceover": "Крючок за 1–2 секунды."
+    },
+    {
+      "type": "counter",
+      "duration": 2,
+      "to": 3,
+      "label": "ошибки",
+      "voiceover": "Обещание."
+    },
+    {
+      "type": "statement",
+      "duration": 2,
+      "text": "Ошибка 1",
+      "voiceover": "…"
+    },
+    {
+      "type": "statement",
+      "duration": 2,
+      "text": "Ошибка 2",
+      "voiceover": "…"
+    },
+    {
+      "type": "statement",
+      "duration": 2,
+      "text": "Ошибка 3",
+      "voiceover": "…"
+    },
+    {
+      "type": "cta",
+      "duration": 2,
+      "text": "Сохрани, пригодится",
+      "voiceover": "Призыв сохранить."
+    }
+  ]
+}

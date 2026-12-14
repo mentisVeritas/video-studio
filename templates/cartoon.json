@@ -1,0 +1,135 @@
+{
+ "id": "tpl-cartoon",
+ "genre": "cartoon",
+ "look": "ВЫБРАТЬ: декорация под историю · 2 персонажа · пузыри с репликами",
+ "style": "clean",
+ "format": "16:9",
+ "fps": 30,
+ "subtitles": false,
+ "voice": {
+  "mode": "tts",
+  "provider": "elevenlabs",
+  "language": "ru",
+  "model": "eleven_multilingual_v2",
+  "speakers": {
+   "anna": {
+    "voiceId": "f2EQNLHF7rLwSqoOy0ZY",
+    "stability": 0.35,
+    "style": 0.55,
+    "speed": 1.05
+   },
+   "max": {
+    "voiceId": "0BcDz9UPwL3MpsnTeUlO",
+    "stability": 0.3,
+    "style": 0.6,
+    "speed": 1.08
+   }
+  }
+ },
+ "music": {
+  "file": "bright-pluck.mp3",
+  "volume": 0.12,
+  "duck": 0.04
+ },
+ "scenes": [
+  {
+   "type": "story",
+   "duration": 6.6,
+   "setting": "kitchen",
+   "transition": "fade",
+   "characters": [
+    {
+     "id": "anna",
+     "look": "woman",
+     "x": 0.3,
+     "mood": "sad",
+     "pose": "stand",
+     "enter": "none"
+    },
+    {
+     "id": "max",
+     "look": "man",
+     "x": 0.72,
+     "enter": "right",
+     "holding": "smartphone",
+     "beats": [
+      {
+       "at": 3.0,
+       "mood": "happy",
+       "pose": "hold"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "anna",
+     "at": 0.4,
+     "text": "Опять кофе закончился, а мне через десять минут выходить."
+    },
+    {
+     "speaker": "max",
+     "at": 3.95,
+     "text": "Спокойно, сейчас закажу в приложении."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "duration": 5,
+   "setting": "street",
+   "transition": "slide",
+   "characters": [
+    {
+     "id": "anna",
+     "look": "woman",
+     "x": 0.35,
+     "mood": "surprised",
+     "enter": "left",
+     "beats": [
+      {
+       "at": 2.4,
+       "mood": "happy",
+       "pose": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "max",
+     "look": "man",
+     "x": 0.68,
+     "mood": "happy",
+     "pose": "point",
+     "enter": "none"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "anna",
+     "at": 0.5,
+     "text": "Подожди, он уже готов?"
+    },
+    {
+     "speaker": "max",
+     "at": 2.3,
+     "text": "Ага, забираем без очереди!"
+    }
+   ]
+  },
+  {
+   "type": "lottie",
+   "duration": 3,
+   "src": "lottie/success.json",
+   "title": "Заказ за 30 секунд",
+   "sub": "Кофейня «Пример»",
+   "transition": "zoom",
+   "lines": [
+    {
+     "speaker": "max",
+     "at": 0.3,
+     "text": "Заказ за тридцать секунд."
+    }
+   ]
+  }
+ ]
+}

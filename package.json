@@ -1,0 +1,45 @@
+{
+  "name": "video-studio",
+  "version": "1.0.0",
+  "description": "Личная видеостудия: JSON-сценарий → MP4 (Remotion + ffmpeg)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs",
+    "preview": "node scripts/preview.mjs",
+    "voice": ".venv/bin/python scripts/voice.py",
+    "typecheck": "tsc -p ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/manrope": "5.3.0",
+    "@fontsource/onest": "5.3.1",
+    "@fontsource/rubik": "5.3.0",
+    "@fontsource/unbounded": "5.3.0",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/layout-utils": "^4.0.548",
+    "@remotion/lottie": "4.0.548",
+    "@remotion/media-utils": "^4.0.548",
+    "@remotion/noise": "^4.0.548",
+    "@remotion/paths": "^4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/shapes": "^4.0.548",
+    "lottie-web": "^5.13.0",
+    "lucide-react": "1.87.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

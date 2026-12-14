@@ -1,0 +1,29 @@
+{
+  "app-desk": {
+    "src": "captures/shoshilma-pitch/app-desk.png",
+    "size": [
+      2880,
+      1800
+    ],
+    "device": "browser",
+    "url": "https://shoshilma-demo-0512.web.app/"
+  },
+  "cb-desk": {
+    "src": "captures/shoshilma-pitch/cb-desk.png",
+    "size": [
+      2880,
+      1800
+    ],
+    "device": "browser",
+    "url": "https://shoshilma-demo-0512.web.app/cb.html"
+  },
+  "app-phone": {
+    "src": "captures/shoshilma-pitch/app-phone.png",
+    "size": [
+      1170,
+      2532
+    ],
+    "device": "phone",
+    "url": "https://shoshilma-demo-0512.web.app/"
+  }
+}

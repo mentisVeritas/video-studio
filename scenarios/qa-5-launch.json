@@ -1,0 +1,462 @@
+{
+  "id": "qa-5-launch",
+  "title": "System & acceptance",
+  "part": "5/5",
+  "genre": "study-explainer",
+  "look": "стикеры: сплошной яркий фон (свой у каждой части), чёрный контур, белые карточки с жёсткой тенью; вопрос сверху, анимация по словам, блиц с таймером",
+  "style": "sticker",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": true,
+  "theme": {
+    "bg": "#CDB9FF",
+    "band": "{\"title\": \"System & acceptance\", \"part\": \"5/5\", \"qs\": [[7.767, 21.8, 16], [21.8, 33.967, 17], [33.967, 46.633, 18], [46.633, 59.967, 19], [59.967, 73.867, 20]]}"
+  },
+  "voice": {
+    "voiceId": "vQxSi2EuaRWwBw3nn6dK",
+    "model": "eleven_v3",
+    "stability": 1.0,
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "track": "voice/qa-5-launch/voice.mp3",
+    "speech": [
+      [
+        0.35,
+        7.15
+      ],
+      [
+        8.117,
+        20.305
+      ],
+      [
+        22.15,
+        32.483
+      ],
+      [
+        34.317,
+        45.123
+      ],
+      [
+        46.983,
+        58.472
+      ],
+      [
+        60.317,
+        72.37
+      ],
+      [
+        74.217,
+        77.747
+      ],
+      [
+        111.55,
+        114.949
+      ]
+    ]
+  },
+  "music": {
+    "file": "sunrise.mp3",
+    "volume": 0.12,
+    "duck": 0.045
+  },
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "hook",
+      "duration": 7.7667,
+      "voiceover": "Код готов, тесты зелёные. {0}Можно запускать? Ещё рано. Остались две большие проверки.",
+      "data": {
+        "visual": "launch",
+        "title": "System & acceptance",
+        "range": "Q16–20",
+        "hold": 0.6,
+        "cues": [
+          2.335
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 14.0333,
+      "transition": "push",
+      "voiceover": "Что проверяет системный тест? {!}Всё готовое приложение, от начала до конца. {0}Выбрал пиццу, {1}оплатил, {2}получил заказ. {3}И на каждом шаге смотрим, что все требования выполнены.",
+      "data": {
+        "q": 16,
+        "en": "What do we check during system testing?",
+        "ans": "The *entire finished app* from *start to finish* to make sure it *meets all rules*.",
+        "visual": "system",
+        "hold": 1.5,
+        "cues": [
+          5.785,
+          7.065,
+          7.785,
+          8.932
+        ],
+        "ansAt": 2.185
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 12.1667,
+      "transition": "push",
+      "voiceover": "Чем он отличается от юнит-теста? {0}Юнит-тест — это проверить одно колесо. {1}{!}Системный тест — проехать на всей машине и убедиться, что всё работает вместе.",
+      "data": {
+        "q": 17,
+        "en": "How is system testing different from unit testing?",
+        "ans": "System testing checks the *whole app* working together, while unit testing checks *one tiny piece*.",
+        "visual": "car",
+        "hold": 1.5,
+        "cues": [
+          2.608,
+          5.528
+        ],
+        "ansAt": 5.528
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 12.6667,
+      "transition": "push",
+      "voiceover": "Что подтверждает приёмочный тест перед запуском? Три вещи. {0}Приложение работает для реальных пользователей. {1}Подходит бизнесу. {2}{!}И готово безопасно работать.",
+      "data": {
+        "q": 18,
+        "en": "What does acceptance testing confirm before launch?",
+        "ans": "That the app *works for real users*, *fits the business*, and is *ready to run safely*.",
+        "visual": "accept",
+        "hold": 1.5,
+        "cues": [
+          4.444,
+          7.424,
+          9.064
+        ],
+        "ansAt": 9.064
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 13.3333,
+      "transition": "push",
+      "voiceover": "Кто тестирует приложение на этапе [UAT|ю-эй-ти]? Обычно не программисты, а {0}{!}реальные пользователи или заказчики. {1}И делают они самые обычные дела: например, заказывают ужин.",
+      "data": {
+        "q": 19,
+        "en": "Who usually tests the app in User Acceptance Testing (UAT)?",
+        "ans": "*Real users or clients* trying out *everyday tasks*.",
+        "visual": "uat",
+        "hold": 1.5,
+        "cues": [
+          5.112,
+          7.379
+        ],
+        "ansAt": 5.112
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 13.9,
+      "transition": "push",
+      "voiceover": "Зачем проверять, готова ли команда? Потому что скоро придут живые люди. {0}Резервные копии, {1}поддержка {2}{!}и мониторинг должны работать с первого дня. {3}Всё готово? Запускаем!",
+      "data": {
+        "q": 20,
+        "en": "Why check if the team is ready to run the app (operational readiness)?",
+        "ans": "To make sure *backups, support, and monitoring* work once real people start using it.",
+        "visual": "ops",
+        "hold": 1.5,
+        "cues": [
+          5.271,
+          6.851,
+          7.251,
+          10.064
+        ],
+        "ansAt": 7.251
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "ready",
+      "duration": 4.3333,
+      "transition": "slide",
+      "voiceover": "Теперь проверь себя. Ответь вслух, пока идёт таймер.",
+      "data": {
+        "n": 5,
+        "cues": []
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 16,
+        "en": "What does system testing check?",
+        "keys": [
+          "The entire finished app",
+          "Start to finish",
+          "Meets all rules"
+        ],
+        "k": 1,
+        "n": 5,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 17,
+        "en": "System vs unit testing?",
+        "keys": [
+          "Unit = one tiny piece",
+          "System = the whole app"
+        ],
+        "k": 2,
+        "n": 5,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 18,
+        "en": "What does acceptance testing confirm?",
+        "keys": [
+          "Works for real users",
+          "Fits the business",
+          "Safe to run"
+        ],
+        "k": 3,
+        "n": 5,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 19,
+        "en": "Who tests in UAT?",
+        "keys": [
+          "Real users or clients",
+          "Everyday tasks"
+        ],
+        "k": 4,
+        "n": 5,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 20,
+        "en": "Why check operational readiness?",
+        "keys": [
+          "Backups",
+          "Support",
+          "Monitoring"
+        ],
+        "k": 5,
+        "n": 5,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "end",
+      "duration": 5.0333,
+      "transition": "slide",
+      "voiceover": "Это были все двадцать вопросов. Теперь ты готов.",
+      "data": {
+        "part": 5,
+        "next": null,
+        "hold": 1.3,
+        "cues": []
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx-tap.mp3",
+      "at": 9.952,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 27.328,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 43.031,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 51.745,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 67.218,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 82.0,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 88.6,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 95.2,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 101.8,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 108.4,
+      "volume": 0.16
+    }
+  ],
+  "captions": [
+    {"text": "Код", "start": 0.35, "end": 0.568},
+    {"text": "готов,", "start": 0.635, "end": 1.128},
+    {"text": "тесты", "start": 1.192, "end": 1.568},
+    {"text": "зелёные.", "start": 1.598, "end": 2.288},
+    {"text": "Можно", "start": 2.335, "end": 2.568},
+    {"text": "запускать?", "start": 2.608, "end": 3.208},
+    {"text": "Ещё", "start": 3.728, "end": 4.408},
+    {"text": "рано.", "start": 4.448, "end": 4.808},
+    {"text": "Остались", "start": 4.928, "end": 5.528},
+    {"text": "две", "start": 5.608, "end": 5.848},
+    {"text": "большие", "start": 5.928, "end": 6.408},
+    {"text": "проверки.", "start": 6.465, "end": 7.008},
+    {"text": "Что проверяет", "start": 8.117, "end": 8.778},
+    {"text": "системный", "start": 8.835, "end": 9.258},
+    {"text": "тест?", "start": 9.322, "end": 9.658},
+    {"text": "Всё", "start": 9.951, "end": 10.618},
+    {"text": "готовое", "start": 10.685, "end": 11.098},
+    {"text": "приложение,", "start": 11.138, "end": 11.898},
+    {"text": "от начала", "start": 11.951, "end": 12.538},
+    {"text": "до конца.", "start": 12.618, "end": 13.338},
+    {"text": "Выбрал", "start": 13.551, "end": 14.138},
+    {"text": "пиццу,", "start": 14.191, "end": 14.778},
+    {"text": "оплатил,", "start": 14.831, "end": 15.498},
+    {"text": "получил", "start": 15.551, "end": 15.898},
+    {"text": "заказ.", "start": 15.965, "end": 16.458},
+    {"text": "И на каждом", "start": 16.698, "end": 17.498},
+    {"text": "шаге", "start": 17.558, "end": 17.818},
+    {"text": "смотрим,", "start": 17.858, "end": 18.378},
+    {"text": "что все", "start": 18.438, "end": 18.778},
+    {"text": "требования", "start": 18.829, "end": 19.338},
+    {"text": "выполнены.", "start": 19.418, "end": 20.485},
+    {"text": "Чем", "start": 22.15, "end": 22.328},
+    {"text": "он", "start": 22.355, "end": 22.408},
+    {"text": "отличается", "start": 22.461, "end": 22.968},
+    {"text": "от юнит-теста?", "start": 23.021, "end": 23.928},
+    {"text": "Юнит-тест —", "start": 24.408, "end": 25.368},
+    {"text": "это проверить", "start": 25.568, "end": 26.168},
+    {"text": "одно", "start": 26.248, "end": 26.568},
+    {"text": "колесо.", "start": 26.608, "end": 27.128},
+    {"text": "Системный", "start": 27.328, "end": 28.008},
+    {"text": "тест —", "start": 28.072, "end": 28.328},
+    {"text": "проехать", "start": 28.528, "end": 28.968},
+    {"text": "на всей", "start": 29.048, "end": 29.448},
+    {"text": "машине", "start": 29.528, "end": 29.928},
+    {"text": "и убедиться,", "start": 30.088, "end": 30.808},
+    {"text": "что всё", "start": 30.848, "end": 31.128},
+    {"text": "работает", "start": 31.181, "end": 31.608},
+    {"text": "вместе.", "start": 31.711, "end": 32.368},
+    {"text": "Что подтверждает", "start": 34.317, "end": 35.15},
+    {"text": "приёмочный", "start": 35.19, "end": 35.71},
+    {"text": "тест", "start": 35.774, "end": 36.03},
+    {"text": "перед", "start": 36.083, "end": 36.35},
+    {"text": "запуском?", "start": 36.41, "end": 37.27},
+    {"text": "Три", "start": 37.45, "end": 37.79},
+    {"text": "вещи.", "start": 37.87, "end": 38.27},
+    {"text": "Приложение", "start": 38.41, "end": 39.23},
+    {"text": "работает", "start": 39.283, "end": 39.71},
+    {"text": "для реальных", "start": 39.77, "end": 40.35},
+    {"text": "пользователей.", "start": 40.406, "end": 41.23},
+    {"text": "Подходит", "start": 41.39, "end": 42.19},
+    {"text": "бизнесу.", "start": 42.259, "end": 42.83},
+    {"text": "И готово", "start": 43.03, "end": 43.71},
+    {"text": "безопасно", "start": 43.8, "end": 44.51},
+    {"text": "работать.", "start": 44.554, "end": 44.99},
+    {"text": "Кто", "start": 46.983, "end": 47.132},
+    {"text": "тестирует", "start": 47.172, "end": 47.692},
+    {"text": "приложение", "start": 47.732, "end": 48.332},
+    {"text": "на этапе", "start": 48.359, "end": 48.812},
+    {"text": "UAT?", "start": 48.932, "end": 49.532},
+    {"text": "Обычно", "start": 49.825, "end": 50.732},
+    {"text": "не программисты,", "start": 50.785, "end": 51.612},
+    {"text": "а реальные", "start": 51.652, "end": 52.092},
+    {"text": "пользователи", "start": 52.14, "end": 52.732},
+    {"text": "или заказчики.", "start": 52.812, "end": 53.852},
+    {"text": "И делают", "start": 54.012, "end": 54.652},
+    {"text": "они", "start": 54.712, "end": 54.892},
+    {"text": "самые", "start": 54.992, "end": 55.452},
+    {"text": "обычные", "start": 55.532, "end": 56.092},
+    {"text": "дела:", "start": 56.14, "end": 56.572},
+    {"text": "например,", "start": 56.634, "end": 57.133},
+    {"text": "заказывают", "start": 57.225, "end": 57.932},
+    {"text": "ужин.", "start": 58.012, "end": 58.372},
+    {"text": "Зачем", "start": 60.317, "end": 60.618},
+    {"text": "проверять,", "start": 60.664, "end": 61.178},
+    {"text": "готова", "start": 61.238, "end": 61.578},
+    {"text": "ли команда?", "start": 61.605, "end": 62.218},
+    {"text": "Потому", "start": 62.438, "end": 63.258},
+    {"text": "что скоро", "start": 63.318, "end": 63.818},
+    {"text": "придут", "start": 63.866, "end": 64.218},
+    {"text": "живые", "start": 64.298, "end": 64.698},
+    {"text": "люди.", "start": 64.762, "end": 65.098},
+    {"text": "Резервные", "start": 65.238, "end": 65.978},
+    {"text": "копии,", "start": 66.058, "end": 66.778},
+    {"text": "поддержка", "start": 66.818, "end": 67.178},
+    {"text": "и мониторинг", "start": 67.218, "end": 67.738},
+    {"text": "должны", "start": 67.807, "end": 68.218},
+    {"text": "работать", "start": 68.271, "end": 68.698},
+    {"text": "с первого", "start": 68.818, "end": 69.338},
+    {"text": "дня.", "start": 69.418, "end": 69.738},
+    {"text": "Всё", "start": 70.031, "end": 70.698},
+    {"text": "готово?", "start": 70.751, "end": 71.498},
+    {"text": "Запускаем!", "start": 71.578, "end": 72.258},
+    {"text": "Теперь", "start": 74.217, "end": 74.586},
+    {"text": "проверь", "start": 74.643, "end": 75.186},
+    {"text": "себя.", "start": 75.226, "end": 75.466},
+    {"text": "Ответь", "start": 75.599, "end": 76.106},
+    {"text": "вслух,", "start": 76.133, "end": 76.506},
+    {"text": "пока", "start": 76.57, "end": 76.826},
+    {"text": "идёт", "start": 76.879, "end": 77.146},
+    {"text": "таймер.", "start": 77.206, "end": 77.626},
+    {"text": "Это были", "start": 111.55, "end": 111.989},
+    {"text": "все", "start": 112.069, "end": 112.309},
+    {"text": "двадцать", "start": 112.373, "end": 112.709},
+    {"text": "вопросов.", "start": 112.766, "end": 113.589},
+    {"text": "Теперь", "start": 113.669, "end": 113.989},
+    {"text": "ты", "start": 114.149, "end": 114.469},
+    {"text": "готов.", "start": 114.536, "end": 114.949}
+  ]
+}

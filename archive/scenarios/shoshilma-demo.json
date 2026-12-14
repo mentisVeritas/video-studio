@@ -1,0 +1,502 @@
+{
+  "id": "shoshilma-demo",
+  "title": "Shoshilma — AI-проверка переводов (демо, 60 c)",
+  "style": "shoshilma",
+  "format": "16:9",
+  "fps": 24,
+  "subtitles": false,
+  "voice": {
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "speakers": {
+      "scammer": {
+        "voiceId": "cjVigY5qzO86Huf0OWal",
+        "stability": 0.4,
+        "style": 0.35,
+        "speed": 1.2
+      },
+      "shoshilma": {
+        "voiceId": "EXAVITQu4vr4xnSDxMaL",
+        "stability": 0.6,
+        "style": 0.2,
+        "speed": 1.06
+      },
+      "dilorom": {
+        "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+        "stability": 0.3,
+        "style": 0.5,
+        "speed": 1.0
+      }
+    },
+    "track": "voice/shoshilma-demo/voice.mp3",
+    "speech": [
+      [
+        7.0,
+        15.176
+      ],
+      [
+        25.5,
+        28.243
+      ],
+      [
+        28.6,
+        33.198
+      ],
+      [
+        33.9,
+        41.893
+      ]
+    ],
+    "phoneFx": [
+      [
+        7.0,
+        10.0
+      ]
+    ]
+  },
+  "music": {
+    "file": "film-tense.mp3",
+    "volume": 0.4,
+    "duck": 0.16,
+    "cues": [
+      {
+        "file": "film-tense.mp3",
+        "scene": 0
+      },
+      {
+        "file": "film-hopeful.mp3",
+        "scene": 4,
+        "volume": 0.38,
+        "duck": 0.14
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "stat",
+      "duration": 5,
+      "transition": "none",
+      "data": {
+        "line1": "278 млрд сумов украли мошенники у жителей Узбекистана за 9 месяцев 2026 года",
+        "line2": "Чаще всего жертва сама подтверждает перевод."
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "call",
+      "duration": 5,
+      "transition": "fade",
+      "data": {
+        "callerId": "Служба безопасности банка"
+      },
+      "lines": [
+        {
+          "speaker": "scammer",
+          "at": 2.0,
+          "fit": 8.2,
+          "text": "Дилором опа, с вашей карты пытаются украсть деньги. Срочно переведите их на безопасный счёт. Банк пришлёт код — просто подтвердите. И никому не говорите.",
+          "start": 7.0,
+          "end": 15.176,
+          "tight": true
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "scammer",
+      "duration": 5,
+      "transition": "none",
+      "data": {
+        "script": [
+          "1. Представиться службой безопасности",
+          "2. Напугать: «карту взламывают»",
+          "3. Перевод на «безопасный счёт»",
+          "4. Попросить подтвердить код",
+          "5. «Никому не говорите»"
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "transfer",
+      "duration": 6,
+      "transition": "none",
+      "data": {
+        "card": "9860 3412 7781 0456",
+        "amount": "15 000 000 сум",
+        "code": "4821",
+        "done": "Перевод выполнен",
+        "caption": "Сегодня SMS-код не спасает: человек сам подтверждает перевод."
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "rewind",
+      "duration": 4,
+      "transition": "none",
+      "data": {
+        "caption": "А теперь — с Shoshilma",
+        "greeting": "давайте убедимся, что всё в порядке"
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "chat",
+      "duration": 8,
+      "transition": "none",
+      "data": {
+        "question": "Расскажите, пожалуйста, для чего этот перевод?",
+        "answer": "Мне звонят из банка, говорят, карту взломали. Надо перевести на безопасный счёт."
+      },
+      "lines": [
+        {
+          "speaker": "shoshilma",
+          "at": 0.5,
+          "fit": 3.0,
+          "text": "Расскажите, пожалуйста, для чего этот перевод?",
+          "start": 25.5,
+          "end": 28.243
+        },
+        {
+          "speaker": "dilorom",
+          "at": 3.6,
+          "fit": 4.6,
+          "text": "Мне звонят из банка, говорят, карту взломали. Надо перевести на безопасный счёт.",
+          "start": 28.6,
+          "end": 33.198
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "stop",
+      "duration": 9,
+      "transition": "none",
+      "data": {
+        "tag": "Распознана схема: «безопасный счёт»",
+        "fact": "Карте получателя 4 дня. Сегодня на неё переводили 37 человек.",
+        "warning": "Банк никогда не просит переводить деньги на «безопасный счёт». Это мошенники. Положите трубку — ваши деньги в безопасности.",
+        "status": "Перевод остановлен"
+      },
+      "lines": [
+        {
+          "speaker": "shoshilma",
+          "at": 0.9,
+          "fit": 8.0,
+          "text": "Банк никогда не просит переводить деньги на \"безопасный счёт\". Это мошенники. Положите трубку — ваши деньги в безопасности.",
+          "start": 33.9,
+          "end": 41.893,
+          "tight": true
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "relief",
+      "duration": 6,
+      "transition": "none",
+      "data": {
+        "declined": "Перевод отклонён"
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "honest",
+      "duration": 6,
+      "transition": "fade",
+      "data": {
+        "amount": "2 000 000 сум",
+        "recipient": "Брат",
+        "question": "Для чего перевод?",
+        "answer": "Брату на учёбу",
+        "done": "Готово",
+        "caption": "Честный перевод — 5 секунд."
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "outro",
+      "duration": 6,
+      "transition": "fade",
+      "data": {
+        "blocks": [
+          "Антифрод банка",
+          "Shoshilma (AI-разговор)",
+          "Решение"
+        ],
+        "note": "Сценарии мошенников обновляются из жалоб каждый день",
+        "brand": "Shoshilma",
+        "tagline": "Не спеши. Мы проверим."
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx-low-hit.mp3",
+      "at": 0.3,
+      "volume": 1.0
+    },
+    {
+      "file": "sfx-ring.mp3",
+      "at": 5.3,
+      "volume": 0.55,
+      "dur": 1.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.3,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.4,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.5,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.6,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.7,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.8,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 15.9,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.0,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.1,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.2,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.3,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.4,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.5,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.6,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.7,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 16.8,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 17.0,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 17.09,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 17.18,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 17.27,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 17.6,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-sms.mp3",
+      "at": 18.0,
+      "volume": 0.7
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 18.4,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 18.6,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 18.8,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 19.0,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 19.3,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-rewind.mp3",
+      "at": 21.0,
+      "volume": 1.0
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 23.58,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 24.0,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 25.4,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 28.45,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-alert.mp3",
+      "at": 33.6,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 34.4,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-stop.mp3",
+      "at": 40.6,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-hangup.mp3",
+      "at": 42.6,
+      "volume": 0.4
+    },
+    {
+      "file": "sfx-stop.mp3",
+      "at": 45.2,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 48.6,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 49.15,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 49.8,
+      "volume": 0.55
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 50.6,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 50.735,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 50.87,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 51.005,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 51.14,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 51.275,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 51.41,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 51.545,
+      "volume": 0.5
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 51.66,
+      "volume": 0.45
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 52.2,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-whoosh.mp3",
+      "at": 57.4,
+      "volume": 0.5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm ci:*)", "Bash(npm i:*)", "Bash(npm install:*)", "Bash(npm run:*)", "Bash(npx tsc:*)",
+      "Bash(node scripts/:*)", "Bash(node .claude/skills/:*)",
+      "Bash(bash scripts/setup.sh:*)", "Bash(bash tools/setup-openmontage.sh:*)",
+      "Bash(.venv/bin/python:*)", "Bash(.venv/bin/pip:*)",
+      "Bash(ffmpeg:*)", "Bash(ffprobe:*)",
+      "Bash(git status:*)", "Bash(git diff:*)", "Bash(git log:*)", "Bash(git pull:*)",
+      "Read", "Edit", "Write"
+    ],
+    "deny": [
+      "Read(./.env)", "Read(./tools/OpenMontage/.env)"
+    ]
+  }
+}

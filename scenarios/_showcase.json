@@ -1,0 +1,22 @@
+{
+  "id": "_showcase",
+  "title": "Все типы сцен (для проверки стилей)",
+  "style": "glow",
+  "format": "9:16",
+  "music": null,
+  "voice": null,
+  "scenes": [
+    { "type": "title", "duration": 2.5, "kicker": "3 шага", "title": "Как копить на мечту", "subtitle": "без жёсткой экономии", "icon": "piggy-bank" },
+    { "type": "statement", "duration": 2.5, "text": "Мечта без суммы — это просто желание", "highlight": ["суммы"], "sub": "шаг 1", "icon": "target" },
+    { "type": "counter", "duration": 2.5, "label": "Цель", "to": 300000, "suffix": "₽", "sub": "путешествие мечты", "icon": "plane" },
+    { "type": "chart", "duration": 3, "chart": "bar", "title": "Копилка по месяцам", "unit": "", "highlightIndex": 5, "data": [{"label":"янв","value":25},{"label":"фев","value":50},{"label":"мар","value":75},{"label":"апр","value":100},{"label":"май","value":125},{"label":"июн","value":150}] },
+    { "type": "chart", "duration": 3, "chart": "line", "title": "Рост накоплений", "unit": "к", "data": [{"label":"1","value":25},{"label":"3","value":75},{"label":"6","value":150},{"label":"9","value":225},{"label":"12","value":300}] },
+    { "type": "chart", "duration": 3, "chart": "donut", "title": "Доля от зарплаты", "data": [{"label":"копим","value":20},{"label":"остальное","value":80}] },
+    { "type": "people", "duration": 2.5, "count": 10, "highlight": 3, "label": "3 из 10 копят", "sub": "будь среди них" },
+    { "type": "list", "duration": 3, "title": "Правила", "items": ["Посчитай цель", "Раздели на месяцы", "Откладывай сразу"] },
+    { "type": "icons", "duration": 2.5, "title": "На что копят", "items": [{"icon":"plane","label":"Путешествие"},{"icon":"house","label":"Квартира"},{"icon":"car","label":"Машина"},{"icon":"graduation-cap","label":"Учёба"}] },
+    { "type": "compare", "duration": 2.5, "title": "Через год", "left": {"label":"Тратил всё","value":"0 ₽","icon":"wallet"}, "right": {"label":"Копил 20%","value":"300 000 ₽","icon":"piggy-bank"}, "winner": "right" },
+    { "type": "quote", "duration": 2.5, "text": "Плати сначала себе", "author": "Джордж Клейсон" },
+    { "type": "cta", "duration": 2.5, "text": "Начни сегодня", "sub": "Подпишись" }
+  ]
+}

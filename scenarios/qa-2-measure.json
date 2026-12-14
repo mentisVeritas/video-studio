@@ -1,0 +1,326 @@
+{
+  "id": "qa-2-measure",
+  "title": "Measuring risks",
+  "part": "2/5",
+  "genre": "study-explainer",
+  "look": "стикеры: сплошной яркий фон (свой у каждой части), чёрный контур, белые карточки с жёсткой тенью; вопрос сверху, анимация по словам, блиц с таймером",
+  "style": "sticker",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": true,
+  "theme": {
+    "bg": "#8FD3FF",
+    "band": "{\"title\": \"Measuring risks\", \"part\": \"2/5\", \"qs\": [[5.067, 22.1, 4], [22.1, 37.267, 5], [37.267, 49.633, 6]]}"
+  },
+  "voice": {
+    "voiceId": "vQxSi2EuaRWwBw3nn6dK",
+    "model": "eleven_v3",
+    "stability": 1.0,
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "track": "voice/qa-2-measure/voice.mp3",
+    "speech": [
+      [
+        0.35,
+        4.478
+      ],
+      [
+        5.417,
+        20.607
+      ],
+      [
+        22.45,
+        35.765
+      ],
+      [
+        37.617,
+        48.132
+      ],
+      [
+        49.983,
+        53.437
+      ],
+      [
+        74.05,
+        76.903
+      ]
+    ]
+  },
+  "music": {
+    "file": "sunrise.mp3",
+    "volume": 0.12,
+    "duck": 0.045
+  },
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "hook",
+      "duration": 5.0667,
+      "voiceover": "Курьер опоздал или {0}утекли данные карт. Что чинить первым?",
+      "data": {
+        "visual": "versus",
+        "title": "Measuring risks",
+        "range": "Q4–6",
+        "hold": 0.6,
+        "cues": [
+          1.722
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 17.0333,
+      "transition": "push",
+      "voiceover": "Как измерить риск? Двумя вопросами. {0}Насколько он вероятен {1}{!}и насколько большим будет ущерб. {2}Курьер опоздал: бывает часто, но вред небольшой. {3}Утекли данные карт: случается редко, зато это катастрофа.",
+      "data": {
+        "q": 4,
+        "en": "How do we measure how big a risk is?",
+        "ans": "By checking *how likely* it is to happen and *how bad* the damage would be.",
+        "visual": "matrix",
+        "hold": 1.5,
+        "cues": [
+          2.824,
+          4.544,
+          7.164,
+          11.244
+        ],
+        "ansAt": 4.544
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 15.1667,
+      "transition": "push",
+      "voiceover": "Чем помогает [FMEA|эф-эм-и-эй]? Это простая таблица поломок. {0}Выписываем всё, что может сломаться. {1}Ставим баллы за ущерб и вероятность. {2}{!}И самые опасные, самые вероятные проблемы поднимаются наверх.",
+      "data": {
+        "q": 5,
+        "en": "What does FMEA help a team do?",
+        "ans": "*List what could break* and *rank* the worst, most likely problems first.",
+        "visual": "fmea",
+        "hold": 1.5,
+        "cues": [
+          4.048,
+          6.581,
+          9.341
+        ],
+        "ansAt": 9.341
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "qa",
+      "duration": 12.3667,
+      "transition": "push",
+      "voiceover": "Почему нельзя починить всё сразу? Потому что {0}время и деньги ограничены. {1}{!}Сначала тратим их на самую большую опасность, {2}потом на среднюю. {3}А мелочь подождёт.",
+      "data": {
+        "q": 6,
+        "en": "Why do we rank risks instead of fixing everything at once?",
+        "ans": "Because *time and money are limited*, so we must fix the *biggest dangers first*.",
+        "visual": "budget",
+        "hold": 1.5,
+        "cues": [
+          3.382,
+          5.375,
+          8.048,
+          9.435
+        ],
+        "ansAt": 5.375
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "ready",
+      "duration": 4.2667,
+      "transition": "slide",
+      "voiceover": "А теперь ты. Успей ответить вслух до конца таймера.",
+      "data": {
+        "n": 3,
+        "cues": []
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 4,
+        "en": "How to measure a risk?",
+        "keys": [
+          "How likely?",
+          "How bad?"
+        ],
+        "k": 1,
+        "n": 3,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 5,
+        "en": "What does FMEA do?",
+        "keys": [
+          "List what could break",
+          "Rank the worst first"
+        ],
+        "k": 2,
+        "n": 3,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "blitz",
+      "duration": 6.6,
+      "transition": "push",
+      "data": {
+        "q": 6,
+        "en": "Why rank risks?",
+        "keys": [
+          "Limited time & money",
+          "Biggest danger first"
+        ],
+        "k": 3,
+        "n": 3,
+        "reveal": 3.8
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "end",
+      "duration": 4.5,
+      "transition": "slide",
+      "voiceover": "Дальше: что делать с риском, когда он найден.",
+      "data": {
+        "part": 2,
+        "next": "Handling risks",
+        "hold": 1.3,
+        "cues": []
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx-tap.mp3",
+      "at": 9.611,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 31.441,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-tap.mp3",
+      "at": 42.642,
+      "volume": 0.22
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 57.7,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 64.3,
+      "volume": 0.16
+    },
+    {
+      "file": "sfx-success.mp3",
+      "at": 70.9,
+      "volume": 0.16
+    }
+  ],
+  "captions": [
+    {"text": "Курьер", "start": 0.35, "end": 0.709},
+    {"text": "опоздал", "start": 0.736, "end": 1.269},
+    {"text": "или утекли", "start": 1.369, "end": 2.149},
+    {"text": "данные", "start": 2.195, "end": 2.469},
+    {"text": "карт.", "start": 2.549, "end": 2.87},
+    {"text": "Что чинить", "start": 3.009, "end": 3.909},
+    {"text": "первым?", "start": 3.957, "end": 4.309},
+    {"text": "Как измерить", "start": 5.417, "end": 6.051},
+    {"text": "риск?", "start": 6.091, "end": 6.372},
+    {"text": "Двумя", "start": 6.571, "end": 7.011},
+    {"text": "вопросами.", "start": 7.068, "end": 7.731},
+    {"text": "Насколько", "start": 7.891, "end": 8.691},
+    {"text": "он", "start": 8.718, "end": 8.771},
+    {"text": "вероятен", "start": 8.831, "end": 9.411},
+    {"text": "и насколько", "start": 9.611, "end": 10.371},
+    {"text": "большим", "start": 10.411, "end": 10.771},
+    {"text": "будет", "start": 10.824, "end": 11.091},
+    {"text": "ущерб.", "start": 11.251, "end": 12.131},
+    {"text": "Курьер", "start": 12.231, "end": 12.771},
+    {"text": "опоздал:", "start": 12.798, "end": 13.491},
+    {"text": "бывает", "start": 13.611, "end": 14.131},
+    {"text": "часто,", "start": 14.198, "end": 14.691},
+    {"text": "но вред", "start": 14.744, "end": 15.171},
+    {"text": "небольшой.", "start": 15.241, "end": 16.171},
+    {"text": "Утекли", "start": 16.311, "end": 16.771},
+    {"text": "данные", "start": 16.817, "end": 17.091},
+    {"text": "карт:", "start": 17.171, "end": 17.811},
+    {"text": "случается", "start": 17.875, "end": 18.451},
+    {"text": "редко,", "start": 18.511, "end": 19.011},
+    {"text": "зато", "start": 19.071, "end": 19.331},
+    {"text": "это катастрофа.", "start": 19.391, "end": 20.491},
+    {"text": "Чем", "start": 22.45, "end": 22.601},
+    {"text": "помогает", "start": 22.663, "end": 23.161},
+    {"text": "FMEA?", "start": 23.268, "end": 23.881},
+    {"text": "Это простая", "start": 24.041, "end": 24.921},
+    {"text": "таблица", "start": 24.978, "end": 25.401},
+    {"text": "поломок.", "start": 25.461, "end": 25.961},
+    {"text": "Выписываем", "start": 26.148, "end": 27.001},
+    {"text": "всё,", "start": 27.081, "end": 27.441},
+    {"text": "что может", "start": 27.471, "end": 27.881},
+    {"text": "сломаться.", "start": 27.908, "end": 28.521},
+    {"text": "Ставим", "start": 28.681, "end": 29.241},
+    {"text": "баллы", "start": 29.301, "end": 29.561},
+    {"text": "за ущерб", "start": 29.614, "end": 30.201},
+    {"text": "и вероятность.", "start": 30.321, "end": 31.241},
+    {"text": "И самые", "start": 31.441, "end": 32.041},
+    {"text": "опасные,", "start": 32.121, "end": 32.921},
+    {"text": "самые", "start": 32.981, "end": 33.241},
+    {"text": "вероятные", "start": 33.31, "end": 33.881},
+    {"text": "проблемы", "start": 33.934, "end": 34.361},
+    {"text": "поднимаются", "start": 34.461, "end": 35.241},
+    {"text": "наверх.", "start": 35.294, "end": 35.934},
+    {"text": "Почему", "start": 37.617, "end": 38.022},
+    {"text": "нельзя", "start": 38.068, "end": 38.342},
+    {"text": "починить", "start": 38.402, "end": 38.822},
+    {"text": "всё", "start": 38.862, "end": 38.982},
+    {"text": "сразу?", "start": 39.062, "end": 39.822},
+    {"text": "Потому", "start": 39.912, "end": 40.342},
+    {"text": "что время", "start": 40.402, "end": 40.982},
+    {"text": "и деньги", "start": 41.102, "end": 41.462},
+    {"text": "ограничены.", "start": 41.569, "end": 42.542},
+    {"text": "Сначала", "start": 42.642, "end": 43.142},
+    {"text": "тратим", "start": 43.182, "end": 43.462},
+    {"text": "их", "start": 43.515, "end": 43.622},
+    {"text": "на самую", "start": 43.649, "end": 44.102},
+    {"text": "большую", "start": 44.169, "end": 44.582},
+    {"text": "опасность,", "start": 44.662, "end": 45.222},
+    {"text": "потом", "start": 45.315, "end": 45.782},
+    {"text": "на среднюю.", "start": 45.809, "end": 46.502},
+    {"text": "А мелочь", "start": 46.702, "end": 47.382},
+    {"text": "подождёт.", "start": 47.442, "end": 48.022},
+    {"text": "А теперь", "start": 49.983, "end": 50.439},
+    {"text": "ты.", "start": 50.519, "end": 50.759},
+    {"text": "Успей", "start": 50.919, "end": 51.319},
+    {"text": "ответить", "start": 51.372, "end": 51.719},
+    {"text": "вслух", "start": 51.772, "end": 52.119},
+    {"text": "до конца", "start": 52.226, "end": 52.759},
+    {"text": "таймера.", "start": 52.839, "end": 53.319},
+    {"text": "Дальше:", "start": 74.05, "end": 74.504},
+    {"text": "что делать", "start": 74.623, "end": 75.383},
+    {"text": "с риском,", "start": 75.403, "end": 75.943},
+    {"text": "когда", "start": 75.996, "end": 76.263},
+    {"text": "он", "start": 76.316, "end": 76.423},
+    {"text": "найден.", "start": 76.471, "end": 76.903}
+  ]
+}

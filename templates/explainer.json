@@ -1,0 +1,85 @@
+{
+  "id": "tpl-explainer",
+  "genre": "explainer",
+  "look": "ВЫБРАТЬ",
+  "style": "flat",
+  "format": "16:9",
+  "fps": 30,
+  "subtitles": true,
+  "voice": {
+    "mode": "tts"
+  },
+  "music": {
+    "file": "calm-pulse.mp3",
+    "volume": 0.12,
+    "duck": 0.05
+  },
+  "scenes": [
+    {
+      "type": "statement",
+      "duration": 3,
+      "text": "Вопрос, который цепляет?",
+      "highlight": [
+        "цепляет"
+      ],
+      "voiceover": "Крючок-вопрос или парадокс."
+    },
+    {
+      "type": "title",
+      "duration": 2.5,
+      "kicker": "Разбираемся",
+      "title": "Тема ролика",
+      "voiceover": "О чём ролик."
+    },
+    {
+      "type": "list",
+      "duration": 4,
+      "title": "Как это работает",
+      "items": [
+        "Шаг 1",
+        "Шаг 2",
+        "Шаг 3"
+      ],
+      "numbered": true,
+      "voiceover": "Механика по шагам."
+    },
+    {
+      "type": "chart",
+      "duration": 3.5,
+      "chart": "bar",
+      "title": "Сравнение",
+      "data": [
+        {
+          "label": "A",
+          "value": 30
+        },
+        {
+          "label": "B",
+          "value": 70
+        }
+      ],
+      "highlightIndex": 1,
+      "voiceover": "Цифры — графиком (только реальные)."
+    },
+    {
+      "type": "people",
+      "duration": 3,
+      "count": 10,
+      "highlight": 3,
+      "label": "3 из 10",
+      "voiceover": "Масштаб на людях."
+    },
+    {
+      "type": "quote",
+      "duration": 3,
+      "text": "Главная мысль одной фразой",
+      "voiceover": "Вывод."
+    },
+    {
+      "type": "cta",
+      "duration": 2.5,
+      "text": "Подписывайтесь",
+      "voiceover": "Призыв."
+    }
+  ]
+}
