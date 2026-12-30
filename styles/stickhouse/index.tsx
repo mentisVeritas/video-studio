@@ -13,8 +13,8 @@ const stickhouse: StyleDefinition = {
     glow: 0, radius: 24, shadow: "0 24px 60px rgba(0,0,0,0.45)", person: "#FFFFFF", personHighlight: "#FFCE7A",
   },
   transition: "none", enterFrames: 15, exitFrames: 8, camera: 0,
-  Overlay: () => (<><AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 75% at 50% 52%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)" }} /><Grain opacity={0.05} /></>),
+  Overlay: () => (<><AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 75% at 50% 52%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.3) 100%)" }} /><Grain opacity={0.05} /></>),
   shots, scenes: {},
-  fonts: [{ family: "Manrope", file: "manrope", weights: [700, 800] }],
+  fonts: [{ family: "Rubik", file: "rubik", weights: [800] }, { family: "Manrope", file: "manrope", weights: [700, 800] }],
 };
 export default stickhouse;

@@ -107,22 +107,106 @@ export const headPos = (pose: Pose, x: number, y: number, s: number, face = 1): 
   return [x + h[0] * s * face, y + h[1] * s];
 };
 
-export const Stick: React.FC<{ x: number; y: number; s?: number; face?: number; pose: Pose; hero?: boolean; color?: string; opacity?: number; shadow?: boolean; t?: number }> = ({ x, y, s = 1, face = 1, pose, hero, color = "#fff", opacity = 1, shadow = true, t = 0 }) => {
-  // лёгкое дыхание, чтобы никто не замирал намертво
-  const b = Math.sin((t * 2 * Math.PI) / 2.6 + x) * 1.6;
+export type Mood = "calm" | "happy" | "sad" | "surprised" | "smug" | "sleep" | "worried";
+export interface Look { skin: string; hair: string; style: "messy" | "cap" | "beret" | "bun" | "pigtails" | "afro"; top: string; top2: string; legs: string; shoes: string; w?: number; dress?: boolean; glasses?: boolean; stache?: boolean }
+/** Актёры: у каждого свой силуэт, цвет и причёска — их нельзя перепутать. */
+export const CAST = {
+  hero: { skin: "#ffd9b8", hair: "#6b3f22", style: "messy", top: "#ffc42e", top2: "#e39f12", legs: "#3d5a94", shoes: "#ffffff" },
+  courier: { skin: "#f2bd92", hair: "#e2463f", style: "cap", top: "#e2463f", top2: "#2f4a86", legs: "#2f4a86", shoes: "#4a2f22", w: 84, stache: true },
+  artist: { skin: "#ffe0cc", hair: "#ef6fa8", style: "beret", top: "#8a55d8", top2: "#6d3dbb", legs: "#f4e4ff", shoes: "#5a2f9a", dress: true },
+  granny: { skin: "#f6cfb0", hair: "#e9edf4", style: "bun", top: "#3f9a63", top2: "#2f7a4d", legs: "#caa98c", shoes: "#6b3d2e", w: 76, dress: true, glasses: true },
+  fan1: { skin: "#ffdcbf", hair: "#f6b73c", style: "pigtails", top: "#4aa8ea", top2: "#2f87c6", legs: "#ffdcbf", shoes: "#d4456a", dress: true },
+  fan2: { skin: "#96603c", hair: "#2b1c16", style: "afro", top: "#ff7f3f", top2: "#d95f24", legs: "#4a4f63", shoes: "#f4f4f4" },
+} satisfies Record<string, Look>;
+export type Who = keyof typeof CAST;
+
+const Face: React.FC<{ look: Look; mood: Mood; talk: boolean; t: number }> = ({ look, mood, talk, t }) => {
+  const ink = "#2a1a18";
+  const blink = (t + look.hair.charCodeAt(2) * 0.13) % 3.1 < 0.12 || mood === "sleep";
+  const open = talk ? 5 + 9 * Math.abs(Math.sin(t * 13) * Math.cos(t * 5.3)) : 0;
+  const brow = { calm: [0, 0], happy: [-3, 0], sad: [2, -16], worried: [0, -14], surprised: [-9, 0], smug: [3, 15], sleep: [4, 0] }[mood];
+  const eye = mood === "surprised" ? 9 : 7;
+  return (
+    <g>
+      <circle cx={-16} cy={16} r={10} fill="#ff7d6e" opacity={0.3} /><circle cx={48} cy={14} r={8} fill="#ff7d6e" opacity={0.3} />
+      {[4, 36].map((x, i) => (
+        <g key={x}>
+          {blink ? <path d={`M${x - 8} -3q8 6 16 0`} stroke={ink} strokeWidth={5} fill="none" strokeLinecap="round" /> : <><ellipse cx={x} cy={-4} rx={eye * 0.86} ry={mood === "smug" ? 5 : eye} fill={ink} /><circle cx={x + 2.5} cy={-7} r={2.6} fill="#fff" /></>}
+          <path d={`M${x - 10} ${-22 + brow[0]}h20`} stroke={look.style === "bun" ? "#b9bfca" : look.style === "cap" ? "#4a2f22" : look.hair} strokeWidth={6} strokeLinecap="round" transform={`rotate(${(i ? -1 : 1) * brow[1]} ${x} ${-22 + brow[0]})`} />
+        </g>
+      ))}
+      {look.glasses ? <g fill="#fff" fillOpacity={0.25} stroke="#7d5a3a" strokeWidth={4}><circle cx={3} cy={-3} r={15} /><circle cx={38} cy={-3} r={14} /><path d="M18-4h6" /></g> : null}
+      {look.stache ? <path d="M-4 17q12-12 24-2q12-10 24 2q-12 6-24 1q-12 5-24-1z" fill="#4a2f22" /> : null}
+      <g transform={`translate(20 ${look.stache ? 27 : 23})`}>
+        {open > 0 ? <ellipse cx={0} cy={0} rx={11} ry={open} fill="#7a1f27" />
+          : mood === "happy" ? <path d="M-14-4Q0 18 14-4Z" fill="#7a1f27" />
+          : mood === "surprised" ? <ellipse rx={7} ry={9} fill="#7a1f27" />
+          : <path d={mood === "smug" ? "M-10 3Q4 8 13-6" : mood === "sad" || mood === "worried" ? "M-11 6Q0-6 11 6" : "M-10 0Q0 7 10 0"} fill="none" stroke={ink} strokeWidth={5} strokeLinecap="round" />}
+      </g>
+      {mood === "sad" ? <path d={`M-2 ${10 + ((t * 26) % 34)}q-7 11 0 14q7-3 0-14z`} fill="#8fd0ff" opacity={0.9} /> : null}
+    </g>
+  );
+};
+const HairBack: React.FC<{ look: Look }> = ({ look: l }) => l.style === "afro" ? <circle cx={-6} cy={-16} r={72} fill={l.hair} />
+  : l.style === "beret" ? <path d="M-50-30Q-84 40-58 84Q-30 96-8 60L20-30Z" fill={l.hair} />
+  : l.style === "bun" ? <circle cx={-46} cy={-46} r={28} fill={l.hair} />
+  : l.style === "pigtails" ? <g fill={l.hair}><path d="M-44-20Q-104-10-92 56Q-62 48-40 14Z" /><path d="M40-30Q86-40 88 10Q66 14 48-4Z" /></g> : null;
+const HairTop: React.FC<{ look: Look }> = ({ look: l }) => {
+  const cap = "M-56 6Q-62-60 0-60Q58-58 55-18Q30-22 10-38Q-10-16-34-14Q-40 4-56 6Z";
+  if (l.style === "messy") return <path d="M-57 12Q-72-28-50-42L-60-66L-30-58L-22-86L2-64L26-84L30-58L58-56Q62-36 54-18L36-34L22-20L4-38L-14-18L-30-20Q-40 6-57 12Z" fill={l.hair} />;
+  if (l.style === "cap") return <g><path d="M-56-6Q-62-66 0-66Q56-64 55-22Z" fill={l.hair} /><path d="M20-30Q80-34 92-14Q60-8 22-14Z" fill="#b5322d" /><circle cx={24} cy={-44} r={11} fill="#fff" /></g>;
+  if (l.style === "beret") return <g><path d={cap} fill={l.hair} /><path d="M-66-32Q-74-86-8-86Q62-84 60-42Q0-62-66-32Z" fill="#e2463f" /><path d="M-10-84l6-16" stroke="#e2463f" strokeWidth={9} strokeLinecap="round" /></g>;
+  if (l.style === "afro") return <path d="M-56-4Q-60-62 0-60Q56-58 54-24Q20-40-20-32Q-44-24-56-4Z" fill={l.hair} />;
+  return <path d={cap} fill={l.hair} />;
+};
+
+export const Stick: React.FC<{ x: number; y: number; s?: number; face?: number; pose: Pose; who?: Who; mood?: Mood; talk?: boolean; opacity?: number; shadow?: boolean; t?: number }> = ({ x, y, s = 1, face = 1, pose, who = "hero", mood = "calm", talk = false, opacity = 1, shadow = true, t = 0 }) => {
+  const b = Math.sin((t * 2 * Math.PI) / 2.6 + x) * 1.8; // дыхание
+  const nod = talk ? Math.sin(t * 11) * 3 : 0;
   const J = joints({ ...pose, hip: [pose.hip[0], pose.hip[1] + b] });
-  const d = (a: V, q: { j: V; e: V }) => `M${a[0]} ${a[1]}L${q.j[0]} ${q.j[1]}L${q.e[0]} ${q.e[1]}`;
+  const l: Look = CAST[who], w = l.w ?? 64;
+  const tilt = pose.lean * 0.45 + pose.head * 0.75 + nod;
+  const leg = (q: { j: V; e: V }, dx: number, dark: boolean) => (
+    <g>
+      <path d={`M${J.hip[0] + dx} ${J.hip[1]}L${q.j[0]} ${q.j[1]}L${q.e[0]} ${q.e[1] - 10}`} fill="none" stroke={l.legs} strokeWidth={l.dress ? 20 : 29} />
+      {dark ? <path d={`M${J.hip[0] + dx} ${J.hip[1]}L${q.j[0]} ${q.j[1]}L${q.e[0]} ${q.e[1] - 10}`} fill="none" stroke="#000" strokeOpacity={0.18} strokeWidth={l.dress ? 20 : 29} /> : null}
+      <path d={`M${q.e[0] - 15} ${q.e[1]}q-2-26 16-26q12 6 30 10q10 8 6 16z`} fill={l.shoes} stroke="#000" strokeOpacity={0.15} strokeWidth={3} />
+    </g>
+  );
+  const arm = (q: { j: V; e: V }, dark: boolean) => {
+    const m: V = [q.j[0] + (q.e[0] - q.j[0]) * 0.72, q.j[1] + (q.e[1] - q.j[1]) * 0.72];
+    return (
+      <g>
+        <circle cx={q.e[0]} cy={q.e[1]} r={15} fill={l.skin} />
+        <path d={`M${J.sh[0]} ${J.sh[1] + 12}L${q.j[0]} ${q.j[1]}L${m[0]} ${m[1]}`} fill="none" stroke={dark ? l.top2 : l.top} strokeWidth={26} />
+        {dark ? null : <path d={`M${J.sh[0]} ${J.sh[1] + 12}L${q.j[0]} ${q.j[1]}L${m[0]} ${m[1]}`} fill="none" stroke="#000" strokeOpacity={0.1} strokeWidth={26} />}
+      </g>
+    );
+  };
+  const [hx, hy] = J.hip, [sx, sy] = J.sh;
+  const nx = -(sy - hy), ny = sx - hx, nl = Math.hypot(nx, ny) || 1, ux = nx / nl, uy = ny / nl;
+  const kn: V = [(J.ll.j[0] + J.rl.j[0]) / 2, (J.ll.j[1] + J.rl.j[1]) / 2];
   return (
     <g opacity={opacity}>
-      {shadow ? <ellipse cx={x} cy={y + 6 * s} rx={78 * s} ry={13 * s} fill="#000" opacity={0.35} /> : null}
-      {hero ? <circle cx={x + J.hip[0] * s * face} cy={y + (J.hip[1] - 60) * s} r={290 * s} fill="url(#heroGlow)" /> : null}
-      <g transform={`translate(${x} ${y}) scale(${s * face} ${s})`} fill="none" stroke={color} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round">
-        <path d={d(J.sh, J.la)} />
-        <path d={d(J.hip, J.ll)} />
-        <path d={d(J.hip, J.rl)} />
-        <path d={`M${J.hip[0]} ${J.hip[1]}L${J.sh[0]} ${J.sh[1]}L${J.head[0]} ${J.head[1]}`} />
-        <path d={d(J.sh, J.ra)} />
-        <circle cx={J.head[0]} cy={J.head[1]} r={41} fill={color} stroke="none" />
+      {shadow ? <ellipse cx={x} cy={y + 6 * s} rx={92 * s} ry={15 * s} fill="#000" opacity={0.25} /> : null}
+      <g transform={`translate(${x} ${y}) scale(${s * face} ${s})`} strokeLinecap="round" strokeLinejoin="round">
+        {arm(J.la, true)}
+        {leg(J.ll, -10, true)}
+        {leg(J.rl, 10, false)}
+        {l.dress ? <path d={`M${hx - ux * w * 0.4} ${hy - uy * w * 0.4 - 20}L${hx + ux * w * 0.4} ${hy + uy * w * 0.4 - 20}L${kn[0] + w * 0.62} ${kn[1] - 4}Q${kn[0]} ${kn[1] + 14} ${kn[0] - w * 0.68} ${kn[1] - 4}Z`} fill={l.top} stroke={l.top} strokeWidth={10} /> : null}
+        <path d={`M${hx} ${hy - 6}L${sx} ${sy + 24}`} stroke={l.top} strokeWidth={w} />
+        {who === "hero" ? <><path d={`M${sx - 30} ${sy + 4}Q${sx - 6} ${sy + 26} ${sx + 30} ${sy + 2}`} stroke={l.top2} strokeWidth={17} fill="none" /><path d={`M${hx - ux * 20} ${hy - 12}L${hx + ux * 22} ${hy - 12}`} stroke={l.top2} strokeWidth={13} /></> : null}
+        {who === "courier" ? <path d={`M${hx} ${hy - 4}L${hx + (sx - hx) * 0.45} ${hy + (sy - hy) * 0.45}`} stroke={l.top2} strokeWidth={w} /> : null}
+        {who === "granny" ? <path d={`M${sx - 24} ${sy + 8}L${sx + 28} ${sy + 8}`} stroke="#f4c95d" strokeWidth={20} /> : null}
+        {who === "artist" ? <g><circle cx={hx + 8} cy={hy - 30} r={7} fill="#ffc42e" /><circle cx={hx - 10} cy={hy - 6} r={6} fill="#5fd0a8" /></g> : null}
+        <g transform={`translate(${J.head[0]} ${J.head[1] - 10}) rotate(${tilt})`}>
+          <HairBack look={l} />
+          <circle r={57} fill={l.skin} />
+          <circle cx={-34} cy={6} r={11} fill={l.skin} stroke="#000" strokeOpacity={0.12} strokeWidth={4} />
+          <Face look={l} mood={mood} talk={talk} t={t} />
+          <HairTop look={l} />
+        </g>
+        {arm(J.ra, false)}
       </g>
     </g>
   );

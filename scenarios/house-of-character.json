@@ -1,17 +1,116 @@
 {
  "id": "house-of-character",
  "genre": "story",
- "look": "немая притча: белые стикмены без лиц, серо-синий город, цвет только у дома, мысли в красных облаках, раскрытие кругом",
+ "look": "мультик-притча: цветные герои с лицами, пузыри с текстом и «бла-бла» голоса, дом меняется от поступков, мысли в красных облаках",
  "style": "stickhouse",
  "format": "9:16",
  "fps": 30,
  "subtitles": false,
  "voice": {
-  "mode": "none"
+  "mode": "file",
+  "volume": 1,
+  "mumble": {
+   "hero": {
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "pitch": 1.22
+   },
+   "courier": {
+    "voiceId": "N2lVS1w4EtoT3dr4eOWO",
+    "pitch": 1.05
+   },
+   "artist": {
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "pitch": 1.3
+   },
+   "granny": {
+    "voiceId": "pFZP5JQG7iQjIQuC4Bku",
+    "pitch": 1.12
+   },
+   "fan1": {
+    "voiceId": "FGY2WhTYpPnrIDTdsKH5",
+    "pitch": 1.35
+   },
+   "fan2": {
+    "voiceId": "IKne3meq5aSn9XLyUdCD",
+    "pitch": 1.15
+   }
+  },
+  "track": "voice/house-of-character/mumble.mp3",
+  "speech": [
+   [
+    3.15,
+    4.45
+   ],
+   [
+    4.1,
+    4.9
+   ],
+   [
+    5.2,
+    5.92
+   ],
+   [
+    8.55,
+    8.86
+   ],
+   [
+    9.35,
+    10.52
+   ],
+   [
+    10.55,
+    11.08
+   ],
+   [
+    13.7,
+    14.73
+   ],
+   [
+    14.9,
+    15.87
+   ],
+   [
+    15.95,
+    16.52
+   ],
+   [
+    18.95,
+    20.04
+   ],
+   [
+    19.8,
+    20.67
+   ],
+   [
+    23.8,
+    24.98
+   ],
+   [
+    26.05,
+    27.22
+   ],
+   [
+    30.25,
+    31.67
+   ],
+   [
+    34.45,
+    35.86
+   ],
+   [
+    39.2,
+    40.03
+   ],
+   [
+    43.95,
+    45.01
+   ]
+  ]
  },
  "music": {
-  "file": "house-score.mp3",
-  "volume": 0.75
+  "file": "house-theme.mp3",
+  "volume": 0.6,
+  "duck": 0.38
  },
  "scenes": [
   {
@@ -22,257 +121,427 @@
   {
    "type": "shot",
    "shot": "help",
-   "duration": 3.2
+   "duration": 3.4,
+   "data": {
+    "lines": [
+     {
+      "who": "courier",
+      "at": 0.35,
+      "text": "Ой, коробки!",
+      "say": "Ой-ёй, бламбу́ки!",
+      "dur": 1.3
+     },
+     {
+      "who": "hero",
+      "at": 1.3,
+      "text": "Давай помогу!",
+      "say": "Бада́й мопугу́!",
+      "dur": 0.8
+     },
+     {
+      "who": "courier",
+      "at": 2.4,
+      "text": "Спасибо!",
+      "say": "Пасибу́ма!",
+      "dur": 0.72
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "house1",
-   "duration": 2.4
+   "duration": 2.2
   },
   {
    "type": "shot",
    "shot": "praise",
-   "duration": 2.8
+   "duration": 3.2,
+   "data": {
+    "lines": [
+     {
+      "who": "artist",
+      "at": 0.15,
+      "text": "Ну как?",
+      "say": "Ну ка́ба?",
+      "dur": 0.31
+     },
+     {
+      "who": "hero",
+      "at": 0.95,
+      "text": "Очень красиво!",
+      "say": "О-о, бле́ни касива́ла!",
+      "dur": 1.17
+     },
+     {
+      "who": "artist",
+      "at": 2.15,
+      "text": "Ура!",
+      "say": "Уря-ля-ля!",
+      "dur": 0.53
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "house2",
-   "duration": 2.2
+   "duration": 2.0
   },
   {
    "type": "shot",
    "shot": "umbrella",
-   "duration": 2.8
+   "duration": 3.2,
+   "data": {
+    "lines": [
+     {
+      "who": "granny",
+      "at": 0.1,
+      "text": "Вся промокла…",
+      "say": "Ох, бля́мся помокла́ля…",
+      "dur": 1.03
+     },
+     {
+      "who": "hero",
+      "at": 1.3,
+      "text": "Возьмите зонт!",
+      "say": "Возми́бе зо́мба!",
+      "dur": 0.97
+     },
+     {
+      "who": "granny",
+      "at": 2.35,
+      "text": "Какой добрый!",
+      "say": "Какуй добы́ль!",
+      "dur": 0.57
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "house3",
-   "duration": 2.2
+   "duration": 2.0
   },
   {
    "type": "shot",
    "shot": "pride",
-   "duration": 3.4
+   "duration": 3.4,
+   "data": {
+    "lines": [
+     {
+      "who": "fan1",
+      "at": 0.15,
+      "text": "Какой дом!",
+      "say": "Вау, какой бо́мба!",
+      "dur": 1.09
+     },
+     {
+      "who": "fan2",
+      "at": 1.0,
+      "text": "Красота!",
+      "say": "Касота́та!",
+      "dur": 0.87
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "inside",
-   "duration": 3.4
+   "duration": 2.9,
+   "data": {
+    "lines": [
+     {
+      "who": "hero",
+      "at": 1.6,
+      "text": "Но… почему?",
+      "say": "Но… помучу́?",
+      "dur": 1.18
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "think1",
-   "duration": 2.8
+   "duration": 3.0,
+   "data": {
+    "lines": [
+     {
+      "who": "hero",
+      "at": 0.95,
+      "text": "Сам бы не смог!",
+      "say": "Хе-хе, самбы не мсог!",
+      "thought": true,
+      "dur": 1.17
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "crack1",
-   "duration": 1.4
+   "duration": 1.2
   },
   {
    "type": "shot",
    "shot": "think2",
-   "duration": 2.8
+   "duration": 3.0,
+   "data": {
+    "lines": [
+     {
+      "who": "hero",
+      "at": 0.95,
+      "text": "Какая мазня!",
+      "say": "Ха-ха, какая базма́ня!",
+      "thought": true,
+      "dur": 1.42
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "crack2",
-   "duration": 1.4
+   "duration": 1.2
   },
   {
    "type": "shot",
    "shot": "think3",
-   "duration": 2.8
+   "duration": 3.0,
+   "data": {
+    "lines": [
+     {
+      "who": "hero",
+      "at": 0.95,
+      "text": "Чтоб он сломался!",
+      "say": "Хе-хе, чтобо́н сломбался!",
+      "thought": true,
+      "dur": 1.41
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "crack3",
-   "duration": 1.4
+   "duration": 1.2
   },
   {
    "type": "shot",
    "shot": "cutaway",
-   "duration": 3.6
+   "duration": 3.8,
+   "data": {
+    "lines": [
+     {
+      "who": "hero",
+      "at": 1.5,
+      "text": "Я же помогал…",
+      "say": "Я зе помуга́ла…",
+      "dur": 0.83
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "sincere",
-   "duration": 4.4
+   "duration": 4.3,
+   "data": {
+    "lines": [
+     {
+      "who": "hero",
+      "at": 2.45,
+      "text": "Пусть получится!",
+      "say": "Пусь палу́чися!",
+      "thought": true,
+      "dur": 1.06
+     }
+    ]
+   }
   },
   {
    "type": "shot",
    "shot": "mend",
-   "duration": 3.8
+   "duration": 4.1,
+   "data": {
+    "title": [
+     "Снаружи — поступки.",
+     "Внутри — мысли."
+    ],
+    "titleAt": 1.2
+   }
   }
  ],
  "sfx": [
   {
    "file": "sfx-creak.mp3",
    "at": 0.15,
-   "volume": 0.25
+   "volume": 0.2
   },
   {
    "file": "sfx-knock.mp3",
    "at": 1.22,
-   "volume": 0.7
+   "volume": 0.55
   },
   {
    "file": "sfx-boxes.mp3",
    "at": 3.4,
-   "volume": 0.6
-  },
-  {
-   "file": "sfx-knock.mp3",
-   "at": 5.08,
-   "volume": 0.35
-  },
-  {
-   "file": "sfx-whoosh.mp3",
-   "at": 5.95,
-   "volume": 0.35
-  },
-  {
-   "file": "sfx-wood-build.mp3",
-   "at": 6.4,
-   "volume": 0.6
-  },
-  {
-   "file": "sfx-claps.mp3",
-   "at": 9.62,
-   "volume": 0.4
-  },
-  {
-   "file": "sfx-whoosh.mp3",
-   "at": 11.15,
-   "volume": 0.35
-  },
-  {
-   "file": "sfx-wood-build.mp3",
-   "at": 11.7,
-   "volume": 0.3
-  },
-  {
-   "file": "sfx-success.mp3",
-   "at": 12.75,
-   "volume": 0.25
-  },
-  {
-   "file": "sfx-rain.mp3",
-   "at": 13.4,
-   "volume": 0.4
-  },
-  {
-   "file": "sfx-tap.mp3",
-   "at": 15.3,
-   "volume": 0.4
-  },
-  {
-   "file": "sfx-whoosh.mp3",
-   "at": 16.15,
-   "volume": 0.35
-  },
-  {
-   "file": "sfx-wood-build.mp3",
-   "at": 16.6,
-   "volume": 0.45
-  },
-  {
-   "file": "sfx-success.mp3",
-   "at": 17.9,
-   "volume": 0.25
-  },
-  {
-   "file": "sfx-creak.mp3",
-   "at": 20.3,
-   "volume": 0.55
-  },
-  {
-   "file": "sfx-low-hit.mp3",
-   "at": 21.8,
-   "volume": 0.6
-  },
-  {
-   "file": "sfx-creak.mp3",
-   "at": 23.3,
-   "volume": 0.35
-  },
-  {
-   "file": "sfx-rewind.mp3",
-   "at": 24.8,
-   "volume": 0.35,
-   "dur": 0.8
-  },
-  {
-   "file": "sfx-boxes.mp3",
-   "at": 26.55,
-   "volume": 0.45
-  },
-  {
-   "file": "sfx-crack.mp3",
-   "at": 28.08,
-   "volume": 0.8
-  },
-  {
-   "file": "sfx-rewind.mp3",
-   "at": 29.2,
-   "volume": 0.3,
-   "dur": 0.7
-  },
-  {
-   "file": "sfx-tear.mp3",
-   "at": 30.4,
    "volume": 0.5
   },
   {
-   "file": "sfx-crack.mp3",
-   "at": 32.28,
-   "volume": 0.8
+   "file": "sfx-knock.mp3",
+   "at": 5.05,
+   "volume": 0.25
   },
   {
-   "file": "sfx-rewind.mp3",
-   "at": 33.4,
-   "volume": 0.3,
-   "dur": 0.7
+   "file": "sfx-whoosh.mp3",
+   "at": 6.1,
+   "volume": 0.3
   },
   {
-   "file": "sfx-rain.mp3",
-   "at": 33.7,
-   "volume": 0.22
-  },
-  {
-   "file": "sfx-tear.mp3",
-   "at": 34.72,
+   "file": "sfx-wood-build.mp3",
+   "at": 6.6,
    "volume": 0.45
   },
   {
-   "file": "sfx-crack.mp3",
-   "at": 36.48,
-   "volume": 0.95
-  },
-  {
-   "file": "sfx-creak.mp3",
-   "at": 38.4,
-   "volume": 0.4
-  },
-  {
-   "file": "sfx-knock.mp3",
-   "at": 43.5,
+   "file": "sfx-claps.mp3",
+   "at": 9.65,
    "volume": 0.3
   },
   {
    "file": "sfx-whoosh.mp3",
-   "at": 45.75,
+   "at": 11.5,
    "volume": 0.3
   },
   {
-   "file": "sfx-knock.mp3",
-   "at": 46.75,
-   "volume": 0.7
+   "file": "sfx-wood-build.mp3",
+   "at": 12.05,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx-success.mp3",
+   "at": 13.1,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx-rain.mp3",
+   "at": 13.6,
+   "volume": 0.3
   },
   {
    "file": "sfx-tap.mp3",
-   "at": 47.2,
-   "volume": 0.6
+   "at": 15.4,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx-whoosh.mp3",
+   "at": 16.7,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx-wood-build.mp3",
+   "at": 17.2,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-success.mp3",
+   "at": 18.4,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx-creak.mp3",
+   "at": 20.7,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx-low-hit.mp3",
+   "at": 22.2,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx-creak.mp3",
+   "at": 23.4,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx-rewind.mp3",
+   "at": 24.75,
+   "volume": 0.28,
+   "dur": 0.7
+  },
+  {
+   "file": "sfx-boxes.mp3",
+   "at": 26.4,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-crack.mp3",
+   "at": 28.18,
+   "volume": 0.65
+  },
+  {
+   "file": "sfx-rewind.mp3",
+   "at": 28.95,
+   "volume": 0.25,
+   "dur": 0.6
+  },
+  {
+   "file": "sfx-tear.mp3",
+   "at": 30.3,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx-crack.mp3",
+   "at": 32.38,
+   "volume": 0.65
+  },
+  {
+   "file": "sfx-rewind.mp3",
+   "at": 33.15,
+   "volume": 0.25,
+   "dur": 0.6
+  },
+  {
+   "file": "sfx-rain.mp3",
+   "at": 33.5,
+   "volume": 0.18
+  },
+  {
+   "file": "sfx-tear.mp3",
+   "at": 34.6,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-crack.mp3",
+   "at": 36.58,
+   "volume": 0.75
+  },
+  {
+   "file": "sfx-creak.mp3",
+   "at": 38.3,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx-tap.mp3",
+   "at": 43.6,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx-whoosh.mp3",
+   "at": 45.7,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx-knock.mp3",
+   "at": 46.8,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx-tap.mp3",
+   "at": 47.25,
+   "volume": 0.5
   }
  ]
 }
