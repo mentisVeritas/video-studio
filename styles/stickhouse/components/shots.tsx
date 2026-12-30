@@ -106,7 +106,7 @@ const umbAct: Act = (t, talk = mute) => {
 const umbrella: React.FC<SceneProps> = ({ scene }) => {
   const t = useT();
   const a = umbAct(t, (w) => talking(scene, t, w));
-  return <Stage zoom={1.03 + ramp(t, 0, 2.8) * 0.05} cx={560} cy={1000}><Town t={t} seed={3} rain={1}>{a.el}<Spark x={735} y={1060} p={lin(t, 1.95, 2.5)} /></Town><Says scene={scene} t={t} over={{ hero: [a.over.hero[0], a.over.hero[1] - (t < 1.9 ? 215 : 0)], granny: [a.over.granny[0], a.over.granny[1] - (t > 1.6 ? 215 : 0)] }} /></Stage>;
+  return <Stage zoom={1.03 + ramp(t, 0, 2.8) * 0.05} cx={560} cy={1000}><Town t={t} seed={3} rain={1}>{a.el}<Spark x={735} y={1060} p={lin(t, 1.95, 2.5)} /></Town><Says scene={scene} t={t} over={{ hero: [a.over.hero[0], a.over.hero[1] - 215 * (1 - ramp(t, 1.6, 1.95))], granny: [a.over.granny[0], a.over.granny[1] - (t > 1.6 ? 215 : 0)] }} /></Stage>;
 };
 
 // ── гордость: входит в дом ──
@@ -123,7 +123,7 @@ const pride: React.FC<SceneProps> = ({ scene }) => {
         <Stick x={pass.x} y={HY + 20} s={HS} face={-1} pose={pass.pose} t={t} who="fan1" mood="happy" talk={talking(scene, t, "fan1")} />
         <Stick x={775} y={HY + 60} s={HS} face={-1} pose={poseAt(t, [[0, POSE.clapA], [0.3, POSE.clapB], [0.6, POSE.clapA], [0.9, POSE.clapB], [1.2, POSE.clapA], [1.6, POSE.proud]])} t={t + 1} who="fan2" mood="happy" talk={talking(scene, t, "fan2")} />
         <Stick x={w.x} y={y} s={HS * (1 - ramp(t, 0.75, 1.85) * 0.06)} pose={w.pose} opacity={1 - ramp(t, 2.5, 2.95)} t={t} mood="smug" />
-        <Says scene={scene} t={t} over={{ fan1: [945, HY - 275], fan2: [762, HY - 235] }} />
+        <Says scene={scene} t={t} until={2.0} over={{ fan1: [945, HY - 275], fan2: [762, HY - 235] }} />
       </Hill>
     </Stage>
   );

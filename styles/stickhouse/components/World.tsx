@@ -188,10 +188,10 @@ export const linesOf = (scene: unknown): Line[] => ((scene as ShotScene).data?.l
 /** Кто сейчас говорит вслух (рот двигается под «бла-бла»). */
 export const talking = (scene: unknown, t: number, who: string) => linesOf(scene).some((l) => l.who === who && !l.thought && t >= l.at && t < l.at + (l.dur ?? 1));
 /** Пузыри речи с текстом: over — точка над головой говорящего. */
-export const Says: React.FC<{ scene: unknown; t: number; over: Record<string, V>; right?: number }> = ({ scene, t, over, right = 1025 }) => {
+export const Says: React.FC<{ scene: unknown; t: number; over: Record<string, V>; right?: number; until?: number }> = ({ scene, t, over, right = 1025, until = 99 }) => {
   const ls = linesOf(scene).filter((l) => !l.thought);
   return <>{ls.map((l, i) => {
-    const end = Math.max(l.at + 0.95, ls[i + 1]?.at ?? 99);
+    const end = Math.max(l.at + 0.95, ls[i + 1]?.at ?? until);
     if (t < l.at - 0.05 || t > end + 0.12) return null;
     const p = ramp(t, l.at - 0.05, l.at + 0.2, Easing.out(Easing.back(1.8))) * (1 - ramp(t, end - 0.02, end + 0.1));
     const h = over[l.who]; const w = Math.max(250, l.text.length * 36 + 90);
