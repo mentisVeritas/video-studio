@@ -24,6 +24,9 @@
   wind     6 c    улица: тёплый воздух, шелест, птицы; появление/затухание по 1.5 c (стыковать внахлёст 1.5 c)
   wind-end 3.6 c  то же коротко: появление 0.6 c, затухание 1.6 c (финал ролика)
   ignite   2.2 c  чирк спички, вспышка, тихое пламя свечи
+  wood-build 1.9 c доски встают на место, стук с ускорением · knock 0.8 c один удар по доске
+  boxes    0.9 c  коробки упали · creak 1.5 c скрип двери · crack 1.3 c дерево треснуло
+  rain     3.4 c  дождь · claps 2 c четыре хлопка (шаг 0.5 c) · tear 0.5 c рвётся бумага
   swell    3.4 c  нарастание к ослепляющему свету (пик на 1.7 c, без удара), мягкий спад
 """
 import subprocess
@@ -495,7 +498,118 @@ def swell():
     return reverb(out[0], 0.35, 0.6), reverb(out[1], 0.35, 0.6)
 
 
+def _knock(f, seed, dur=0.28):
+    """Удар по доске: глухие моды дерева + щелчок."""
+    r = np.random.default_rng(seed)
+    t = tt(dur)
+    s = sum(g * np.sin(2 * np.pi * f * k * t + k) * np.exp(-t * d) for k, g, d in ((1, 1, 24), (2.27, 0.55, 34), (4.1, 0.3, 55), (6.3, 0.16, 80)))
+    return (s + bp(r.standard_normal(len(t)), 700, 3800) * np.exp(-t * 90) * 0.9) * fade(len(t), 0.001, 0.04)
+
+
+def wood_build():
+    """Доски встают на место: стук с ускорением, последний удар — точка."""
+    L, R = np.zeros(int(1.9 * SR)), np.zeros(int(1.9 * SR))
+    at, gap, i = 0.0, 0.2, 0
+    while at < 1.25:
+        k = _knock(190 + (i * 53) % 170, 100 + i) * (0.55 + 0.2 * (i % 3))
+        pan = 0.5 + 0.35 * np.sin(i * 2.1)
+        place(L, k * (1 - pan) * 1.4, at)
+        place(R, k * pan * 1.4, at)
+        at, gap, i = at + gap, max(0.085, gap * 0.9), i + 1
+    for b in (L, R):
+        place(b, _knock(150, 7, 0.4) * 1.3, 1.36)
+    return reverb(L, 0.2), reverb(R, 0.2)
+
+
+def knock():
+    x = np.zeros(int(0.8 * SR))
+    place(x, _knock(165, 5, 0.4), 0)
+    return reverb(x, 0.25), reverb(x, 0.22)
+
+
+def boxes():
+    """Коробки падают: три глухих картонных удара."""
+    r = np.random.default_rng(12)
+    x = np.zeros(int(0.9 * SR))
+    for at, f, g in ((0, 95, 1), (0.09, 120, 0.7), (0.21, 105, 0.5)):
+        t = tt(0.3)
+        place(x, g * (np.sin(2 * np.pi * f * t) * np.exp(-t * 20) + lp(r.standard_normal(len(t)), 900) * np.exp(-t * 28) * 1.6), at)
+    return reverb(x, 0.15), reverb(x, 0.18)
+
+
+def creak():
+    """Скрип двери: прерывистое трение, тон ползёт."""
+    r = np.random.default_rng(21)
+    n = int(1.5 * SR)
+    t = np.arange(n) / SR
+    rate = 38 + 30 * np.sin(np.pi * t / 1.5) + 14 * np.sin(2 * np.pi * 1.3 * t)
+    ph = np.cumsum(rate) / SR
+    pulses = np.diff(np.floor(ph), prepend=0) * (0.7 + 0.3 * r.random(n))
+    x = sum(g * bp(pulses, f * 0.93, f * 1.07) for f, g in ((430, 1), (910, 0.9), (1480, 0.7), (2350, 0.4)))
+    x *= np.sin(np.pi * np.clip(t / 1.5, 0, 1)) ** 0.6
+    return reverb(x, 0.4), reverb(np.roll(x, 200), 0.4)
+
+
+def crack():
+    """Дерево трескается: россыпь щелчков + низкий удар."""
+    r = np.random.default_rng(31)
+    n = int(1.3 * SR)
+    out = []
+    for ch in range(2):
+        x = np.zeros(n)
+        for i in range(26):
+            at = 0.42 * r.random() ** 1.6
+            t = tt(0.05)
+            place(x, bp(r.standard_normal(len(t)), 500, 5200) * np.exp(-t * (90 + 150 * r.random())) * (1 - at) * (0.4 + r.random()), at)
+        t = tt(0.8)
+        place(x, np.sin(2 * np.pi * (58 * t + 3 * np.exp(-t * 12))) * np.exp(-t * 6) * 1.1, 0)
+        out.append(reverb(x, 0.3))
+    return out[0], out[1]
+
+
+def rain():
+    """Дождь 3.4 c: ровный шум + капли, мягкие края."""
+    r = np.random.default_rng(41)
+    n = int(3.4 * SR)
+    out = []
+    for ch in range(2):
+        x = bp(r.standard_normal(n), 900, 7000) * 0.35
+        for i in range(120):
+            t = tt(0.03)
+            place(x, np.sin(2 * np.pi * (1400 + 2600 * r.random()) * t) * np.exp(-t * 160) * 0.35 * r.random(), 3.3 * r.random())
+        out.append(x * fade(n, 0.35, 0.6))
+    return out[0], out[1]
+
+
+def claps():
+    """Четыре хлопка в ладоши, шаг 0.5 c."""
+    r = np.random.default_rng(51)
+    x = np.zeros(int(2.0 * SR))
+    for i in range(4):
+        t = tt(0.16)
+        place(x, bp(r.standard_normal(len(t)), 800, 3200) * np.exp(-t * 42) * (0.85 + 0.15 * r.random()), i * 0.5)
+    return reverb(x, 0.2), reverb(x, 0.24)
+
+
+def tear():
+    """Рвётся бумага."""
+    r = np.random.default_rng(61)
+    n = int(0.5 * SR)
+    t = np.arange(n) / SR
+    g = np.abs(lp1(r.standard_normal(n), 90))
+    x = hp(r.standard_normal(n), 1800) * (0.25 + g / g.max()) * np.sin(np.pi * t / 0.5) ** 0.5
+    return x, np.roll(x, 60)
+
+
 SFX = {
+    "wood-build": wood_build,
+    "knock": knock,
+    "boxes": boxes,
+    "creak": creak,
+    "crack": crack,
+    "rain": rain,
+    "claps": claps,
+    "tear": tear,
     "low-hit": low_hit,
     "ring": ring,
     "sms": sms,

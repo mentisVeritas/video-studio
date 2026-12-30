@@ -1,0 +1,278 @@
+{
+ "id": "house-of-character",
+ "genre": "story",
+ "look": "немая притча: белые стикмены без лиц, серо-синий город, цвет только у дома, мысли в красных облаках, раскрытие кругом",
+ "style": "stickhouse",
+ "format": "9:16",
+ "fps": 30,
+ "subtitles": false,
+ "voice": {
+  "mode": "none"
+ },
+ "music": {
+  "file": "house-score.mp3",
+  "volume": 0.75
+ },
+ "scenes": [
+  {
+   "type": "shot",
+   "shot": "hook",
+   "duration": 2.8
+  },
+  {
+   "type": "shot",
+   "shot": "help",
+   "duration": 3.2
+  },
+  {
+   "type": "shot",
+   "shot": "house1",
+   "duration": 2.4
+  },
+  {
+   "type": "shot",
+   "shot": "praise",
+   "duration": 2.8
+  },
+  {
+   "type": "shot",
+   "shot": "house2",
+   "duration": 2.2
+  },
+  {
+   "type": "shot",
+   "shot": "umbrella",
+   "duration": 2.8
+  },
+  {
+   "type": "shot",
+   "shot": "house3",
+   "duration": 2.2
+  },
+  {
+   "type": "shot",
+   "shot": "pride",
+   "duration": 3.4
+  },
+  {
+   "type": "shot",
+   "shot": "inside",
+   "duration": 3.4
+  },
+  {
+   "type": "shot",
+   "shot": "think1",
+   "duration": 2.8
+  },
+  {
+   "type": "shot",
+   "shot": "crack1",
+   "duration": 1.4
+  },
+  {
+   "type": "shot",
+   "shot": "think2",
+   "duration": 2.8
+  },
+  {
+   "type": "shot",
+   "shot": "crack2",
+   "duration": 1.4
+  },
+  {
+   "type": "shot",
+   "shot": "think3",
+   "duration": 2.8
+  },
+  {
+   "type": "shot",
+   "shot": "crack3",
+   "duration": 1.4
+  },
+  {
+   "type": "shot",
+   "shot": "cutaway",
+   "duration": 3.6
+  },
+  {
+   "type": "shot",
+   "shot": "sincere",
+   "duration": 4.4
+  },
+  {
+   "type": "shot",
+   "shot": "mend",
+   "duration": 3.8
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx-creak.mp3",
+   "at": 0.15,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx-knock.mp3",
+   "at": 1.22,
+   "volume": 0.7
+  },
+  {
+   "file": "sfx-boxes.mp3",
+   "at": 3.4,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx-knock.mp3",
+   "at": 5.08,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-whoosh.mp3",
+   "at": 5.95,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-wood-build.mp3",
+   "at": 6.4,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx-claps.mp3",
+   "at": 9.62,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx-whoosh.mp3",
+   "at": 11.15,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-wood-build.mp3",
+   "at": 11.7,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx-success.mp3",
+   "at": 12.75,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx-rain.mp3",
+   "at": 13.4,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx-tap.mp3",
+   "at": 15.3,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx-whoosh.mp3",
+   "at": 16.15,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-wood-build.mp3",
+   "at": 16.6,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx-success.mp3",
+   "at": 17.9,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx-creak.mp3",
+   "at": 20.3,
+   "volume": 0.55
+  },
+  {
+   "file": "sfx-low-hit.mp3",
+   "at": 21.8,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx-creak.mp3",
+   "at": 23.3,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx-rewind.mp3",
+   "at": 24.8,
+   "volume": 0.35,
+   "dur": 0.8
+  },
+  {
+   "file": "sfx-boxes.mp3",
+   "at": 26.55,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx-crack.mp3",
+   "at": 28.08,
+   "volume": 0.8
+  },
+  {
+   "file": "sfx-rewind.mp3",
+   "at": 29.2,
+   "volume": 0.3,
+   "dur": 0.7
+  },
+  {
+   "file": "sfx-tear.mp3",
+   "at": 30.4,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx-crack.mp3",
+   "at": 32.28,
+   "volume": 0.8
+  },
+  {
+   "file": "sfx-rewind.mp3",
+   "at": 33.4,
+   "volume": 0.3,
+   "dur": 0.7
+  },
+  {
+   "file": "sfx-rain.mp3",
+   "at": 33.7,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx-tear.mp3",
+   "at": 34.72,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx-crack.mp3",
+   "at": 36.48,
+   "volume": 0.95
+  },
+  {
+   "file": "sfx-creak.mp3",
+   "at": 38.4,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx-knock.mp3",
+   "at": 43.5,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx-whoosh.mp3",
+   "at": 45.75,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx-knock.mp3",
+   "at": 46.75,
+   "volume": 0.7
+  },
+  {
+   "file": "sfx-tap.mp3",
+   "at": 47.2,
+   "volume": 0.6
+  }
+ ]
+}
