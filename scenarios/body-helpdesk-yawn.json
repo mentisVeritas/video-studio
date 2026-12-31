@@ -1,0 +1,285 @@
+{
+  "id": "body-helpdesk-yawn",
+  "genre": "cartoon-science",
+  "look": "созвон органов в тёмно-синем офисе · SVG-персонажи с толстым контуром · карточки улик и счётчик зевков",
+  "style": "helpdesk",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": false,
+  "voice": {
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "language": "ru",
+    "model": "eleven_multilingual_v2",
+    "speakers": {
+      "operator": {
+        "voiceId": "gedzfqL7OGdPbwm0ynTP",
+        "stability": 0.3,
+        "style": 0.55,
+        "speed": 1.08
+      },
+      "brain": {
+        "voiceId": "ogi2DyUAKJb7CEdqqvlU",
+        "stability": 0.3,
+        "style": 0.55,
+        "speed": 1.05
+      },
+      "lungs": {
+        "voiceId": "kwajW3Xh5svCeKU5ky2S",
+        "stability": 0.3,
+        "style": 0.55,
+        "speed": 1.1
+      },
+      "jaw": {
+        "voiceId": "0BcDz9UPwL3MpsnTeUlO",
+        "stability": 0.3,
+        "style": 0.55,
+        "speed": 1.05
+      },
+      "eyes": {
+        "voiceId": "f2EQNLHF7rLwSqoOy0ZY",
+        "stability": 0.3,
+        "style": 0.55,
+        "speed": 1.1
+      }
+    },
+    "track": "voice/body-helpdesk-yawn/voice.mp3",
+    "speech": [
+      [
+        1.6,
+        6.39
+      ],
+      [
+        7.083,
+        9.516
+      ],
+      [
+        10.217,
+        13.393
+      ],
+      [
+        14.083,
+        18.25
+      ],
+      [
+        18.95,
+        22.949
+      ],
+      [
+        23.65,
+        27.312
+      ],
+      [
+        29.85,
+        33.869
+      ]
+    ]
+  },
+  "music": {
+    "file": "bright-pluck.mp3",
+    "volume": 0.12,
+    "duck": 0.05
+  },
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "desk",
+      "duration": 6.8333,
+      "transition": "none",
+      "data": {
+        "who": "operator",
+        "mood": "calm",
+        "count": 0,
+        "yawnAt": 0.1,
+        "card": {
+          "kind": "ticket",
+          "title": "Заявка №1",
+          "text": "Почему я опять зеваю?"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "operator",
+          "at": 1.6,
+          "text": "Техподдержка тела. Срочная заявка: хозяин опять зевает!",
+          "start": 1.6,
+          "end": 6.39
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "desk",
+      "duration": 3.1333,
+      "transition": "push",
+      "data": {
+        "who": "brain",
+        "mood": "sly",
+        "count": 1
+      },
+      "lines": [
+        {
+          "speaker": "brain",
+          "at": 0.25,
+          "text": "Так. Лёгкие! Опять кислорода не хватает?",
+          "start": 7.083,
+          "end": 9.516
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "desk",
+      "duration": 3.8667,
+      "transition": "push",
+      "data": {
+        "who": "lungs",
+        "mood": "panic",
+        "count": 1,
+        "card": {
+          "kind": "evidence",
+          "title": "Улика: опыт 1987 года",
+          "text": "Больше кислорода —\nзевков не меньше"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "lungs",
+          "at": 0.25,
+          "text": "Это не мы! Людям давали чистый кислород, а зевали они столько же!",
+          "start": 10.217,
+          "end": 13.392
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "desk",
+      "duration": 4.8667,
+      "transition": "push",
+      "data": {
+        "who": "jaw",
+        "mood": "sly",
+        "count": 1
+      },
+      "lines": [
+        {
+          "speaker": "jaw",
+          "at": 0.25,
+          "text": "Мне сверху приказали, я и открылась. Кто-то у нас перегрелся…",
+          "start": 14.083,
+          "end": 18.251
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "desk",
+      "duration": 4.7,
+      "transition": "push",
+      "data": {
+        "who": "brain",
+        "mood": "guilty",
+        "count": 1,
+        "card": {
+          "kind": "stamp",
+          "title": "Признание Мозга",
+          "text": "Зевок — это\nохлаждение?"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "brain",
+          "at": 0.25,
+          "text": "Ладно. Возможно, зевком я себя охлаждаю. Но это пока только версия!",
+          "start": 18.95,
+          "end": 22.949
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "desk",
+      "duration": 6.2,
+      "transition": "push",
+      "data": {
+        "who": "eyes",
+        "mood": "wow",
+        "count": 1,
+        "yawnAt": 4.01,
+        "allYawn": true,
+        "card": {
+          "kind": "alert",
+          "title": "Срочная новость",
+          "text": "Зевота заразна"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "eyes",
+          "at": 0.25,
+          "text": "Внимание! Там кто-то зевнул! Мы уже всем показали!",
+          "start": 23.65,
+          "end": 27.312
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "shot": "desk",
+      "duration": 5.8667,
+      "transition": "push",
+      "data": {
+        "who": "operator",
+        "mood": "sly",
+        "count": 6,
+        "card": {
+          "kind": "next",
+          "title": "Заявка №2",
+          "text": "Зевнули? Напишите\nв комментариях"
+        }
+      },
+      "lines": [
+        {
+          "speaker": "operator",
+          "at": 0.25,
+          "text": "А вы сейчас не зевнули? Тогда открываю заявку номер два.",
+          "start": 29.85,
+          "end": 33.869
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx-yawn.mp3",
+      "at": 0.1,
+      "volume": 0.8
+    },
+    {
+      "file": "sfx-yawn.mp3",
+      "at": 27.41,
+      "volume": 0.8
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 10.07,
+      "volume": 0.35
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 18.8,
+      "volume": 0.35
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 23.5,
+      "volume": 0.35
+    },
+    {
+      "file": "sfx-chat.mp3",
+      "at": 29.7,
+      "volume": 0.35
+    }
+  ]
+}
