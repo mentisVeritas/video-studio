@@ -1,0 +1,267 @@
+{
+  "id": "rewind-ugu",
+  "title": "Перемотка",
+  "genre": "story",
+  "look": "вечерняя кухня: от синей ночи к закатной перемотке назад, рисованные герои, пузыри, часы в углу, тихое пианино",
+  "style": "rewind",
+  "format": "9:16",
+  "fps": 30,
+  "subtitles": false,
+  "voice": {
+    "mode": "none",
+    "provider": "elevenlabs",
+    "language": "ru",
+    "model": "eleven_multilingual_v2",
+    "speakers": {
+      "katya": {
+        "voiceId": "f2EQNLHF7rLwSqoOy0ZY",
+        "stability": 0.35,
+        "style": 0.55
+      },
+      "dima": {
+        "voiceId": "0BcDz9UPwL3MpsnTeUlO",
+        "stability": 0.35,
+        "style": 0.5
+      },
+      "narrator": {
+        "voiceId": "vQxSi2EuaRWwBw3nn6dK",
+        "stability": 0.5,
+        "style": 0.25
+      }
+    }
+  },
+  "music": {
+    "file": "rewind-piano.mp3",
+    "volume": 0.28,
+    "duck": 0.14
+  },
+  "scenes": [
+    {
+      "type": "shot",
+      "shot": "slam",
+      "duration": 6.0333,
+      "transition": "none",
+      "lines": [
+        {
+          "speaker": "katya",
+          "text": "Да делай что хочешь!",
+          "at": 0.7
+        },
+        {
+          "speaker": "narrator",
+          "text": "Думаете, всё началось здесь?",
+          "at": 3.18
+        }
+      ],
+      "data": {
+        "cues": [
+          [
+            0.7,
+            2.48
+          ],
+          [
+            3.18,
+            5.53
+          ]
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "standoff",
+      "duration": 4.7,
+      "transition": "none",
+      "lines": [
+        {
+          "speaker": "dima",
+          "text": "Опять ты начинаешь!",
+          "at": 1.25
+        },
+        {
+          "speaker": "katya",
+          "text": "Я начинаю?!",
+          "at": 3.21
+        }
+      ],
+      "data": {
+        "cues": [
+          [
+            1.25,
+            2.96
+          ],
+          [
+            3.21,
+            4.35
+          ]
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "dishes",
+      "duration": 6.5667,
+      "transition": "none",
+      "lines": [
+        {
+          "speaker": "katya",
+          "text": "Мог бы хоть раз помыть посуду.",
+          "at": 1.25
+        },
+        {
+          "speaker": "dima",
+          "text": "А ты могла бы не пилить.",
+          "at": 4.09
+        }
+      ],
+      "data": {
+        "cues": [
+          [
+            1.25,
+            3.74
+          ],
+          [
+            4.09,
+            6.15
+          ]
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "door",
+      "duration": 7.2333,
+      "transition": "none",
+      "lines": [
+        {
+          "speaker": "katya",
+          "text": "Представляешь, что сегодня было…",
+          "at": 1.9
+        },
+        {
+          "speaker": "dima",
+          "text": "Угу.",
+          "at": 5.44
+        }
+      ],
+      "data": {
+        "cues": [
+          [
+            1.9,
+            4.54
+          ],
+          [
+            5.44,
+            6.24
+          ]
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "freeze",
+      "duration": 4.9,
+      "transition": "none",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Вот она. Не посуда и не крик. Всего одно «угу».",
+          "at": 0.5
+        }
+      ],
+      "data": {
+        "cues": [
+          [
+            0.5,
+            4.21
+          ]
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "retake",
+      "duration": 8.1667,
+      "transition": "none",
+      "lines": [
+        {
+          "speaker": "dima",
+          "text": "У меня голова кипит. Дай пять минут, и расскажешь.",
+          "at": 1.5
+        },
+        {
+          "speaker": "katya",
+          "text": "Хорошо.",
+          "at": 6.02
+        }
+      ],
+      "data": {
+        "cues": [
+          [
+            1.5,
+            5.42
+          ],
+          [
+            6.02,
+            6.87
+          ]
+        ]
+      }
+    },
+    {
+      "type": "shot",
+      "shot": "final",
+      "duration": 8.5,
+      "transition": "none",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "Перемотки в жизни нет. Зато есть следующее «угу», которое можно не сказать.",
+          "at": 0.6
+        }
+      ],
+      "data": {
+        "cues": [
+          [
+            0.6,
+            6.31
+          ]
+        ]
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx-rewind.mp3",
+      "at": 6.03,
+      "volume": 0.45,
+      "dur": 1.0
+    },
+    {
+      "file": "sfx-rewind.mp3",
+      "at": 10.73,
+      "volume": 0.45,
+      "dur": 1.0
+    },
+    {
+      "file": "sfx-rewind.mp3",
+      "at": 17.3,
+      "volume": 0.45,
+      "dur": 1.0
+    },
+    {
+      "file": "sfx-low-hit.mp3",
+      "at": 0.15,
+      "volume": 0.6
+    },
+    {
+      "file": "sfx-stop.mp3",
+      "at": 24.53,
+      "volume": 0.3
+    },
+    {
+      "file": "sfx-whoosh.mp3",
+      "at": 29.43,
+      "volume": 0.35
+    }
+  ]
+}
